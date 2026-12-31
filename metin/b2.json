@@ -1,0 +1,184 @@
+{
+"aci": {
+"gunes-ay": {
+"kav": "İsteklerin ve duyguların aynı yöne bakar; bu sana bütünlük ve güçlü bir odak verir. Dışarıdan bakmayı unutursan kendi penceren tek gerçek gibi görünebilir.",
+"uyum": "Kim olmak istediğinle neye ihtiyaç duyduğun rahatça anlaşır. İç dengen kararlarını destekler; bu kolaylığı fark etmezsen kendini geliştirmeyi erteleyebilirsin.",
+"zor": "Hedeflerin bir yana, duygusal ihtiyaçların öbür yana çekebilir. Bu gerilim huzursuz etse de, ikisine de sırayla yer verdikçe güçlü bir öz farkındalığa dönüşür."},
+"gunes-merkur": {
+"kav": "Kimliğinle düşüncelerin iç içedir; kendini konuşarak ve fikir üreterek ortaya koyarsın. Eleştirilen bir görüşü kendine saldırı gibi algılamamaya dikkat edebilirsin.",
+"uyum": "Düşüncelerin amacınla uyumlu ilerler, kendini açık ifade etmek kolaylaşır. Bu akıcılık öğretme ve anlatma işlerinde güzel bir destek olabilir.",
+"zor": "Söylediklerinle gerçekte olmak istediğin kişi ara sıra ayrışabilir. Acele etmeden kendi cümleni bulmak, anlatımını zamanla keskinleştirir."},
+"gunes-venus": {
+"kav": "Sıcaklık, zevk ve sevilme isteği kimliğinin ön sırasındadır. Çekici bir uyum yaratırsın, fakat herkesi memnun etme arzusu kararlarını yumuşatabilir.",
+"uyum": "Kendinle barışık bir sevgi dili geliştirebilirsin; güzellik ve dostluk enerjini artırır. İnsanlarla kolay kaynaşman doğal bir yeteneğe dönüşebilir.",
+"zor": "Beğenilme isteğiyle özgün olma ihtiyacı küçük çatışmalar yaratabilir. Onay gelmese de kendi değerini korumayı öğrenmek ilişkilerine rahatlık getirir."},
+"gunes-mars": {
+"kav": "Canlı, girişken ve rekabetçi bir enerjin var; istediğini yapmak için beklemezsin. Sabırsızlık ve sert çıkışlar, bu gücün dikkat isteyen tarafıdır.",
+"uyum": "İraden ve eylemin birbirini destekler, başladığın işe cesaretle yüklenirsin. Sağlıklı bir özgüvenle hakkını savunmak sana doğal gelebilir.",
+"zor": "Kendini kanıtlama dürtüsü seni çatışmaya ya da aşırı zorlamaya itebilir. Enerjiyi belli bir hedefe ve harekete yönlendirmek onu yapıcı kılar."},
+"gunes-jupiter": {
+"kav": "İyimserlik, özgüven ve büyüme isteği sende yoğunlaşır. İnsanlara umut verirsin; gücünü abartmak ya da her fırsata atlamak dengeyi bozabilir.",
+"uyum": "Geniş bakışın ve içten güvenin yeni kapılara yönelmeni kolaylaştırır. Cömertliğin çevrende olumlu karşılık bulur, emek eklediğinde bu eğilim derinleşir.",
+"zor": "Büyük beklentilerle gerçek kapasiten arasında mesafe oluşabilir. Coşkunu küçük adımlarla sınamak, hem verdiğin sözleri hem güvenini korur."},
+"gunes-saturn": {
+"kav": "Sorumluluk duygusu kimliğinle birleşir; ciddi, dayanıklı ve hedefli olabilirsin. Kendine karşı sertlik yumuşadığında başarının tadını daha çok çıkarırsın.",
+"uyum": "Disiplinin benliğini destekler, uzun vadeli işlerde istikrar gösterirsin. Sabırla kurduğun yapılar sana sessiz ama sağlam bir özgüven verir.",
+"zor": "Yetersiz olduğun hissi ya da otoriteyle sürtüşme seni frenleyebilir. Zorlandıkça pes etmeyip kendine adil davranmak olgunluk ve güç kazandırır."},
+"gunes-uranus": {
+"kav": "Özgünlük ve bağımsızlık kimliğinin merkezindedir; kalıplara sığmak istemezsin. Ani yön değişimleri heyecan katar ama sürekliliği zorlaştırabilir.",
+"uyum": "Farklılığını rahatça taşır, yeniliklere merakla uyum sağlarsın. Kendin kalarak ortama taze bir bakış getirmen kolay olabilir.",
+"zor": "Kısıtlandığını hissettiğinde isyan edebilir ya da aniden kopabilirsin. Özgürlük ihtiyacını erkenden dile getirmek sürprizleri azaltır."},
+"gunes-neptun": {
+"kav": "Hayal gücün ve empatin güçlüdür, kimliğin ortamla kolay karışabilir. Sanata yatkınlık verebilir; net sınırlar kendini kaybetmemene yardım eder.",
+"uyum": "İlhamını günlük hayata taşıyabilir, insanlara anlayışla yaklaşabilirsin. İdeallerin benliğine yumuşak ve yaratıcı bir renk katar.",
+"zor": "Kim olduğun konusunda bulanıklık ya da kendini feda etme eğilimi yaşayabilirsin. Hayali gerçekle karşılaştırmak hayal kırıklığını azaltır."},
+"gunes-pluton": {
+"kav": "Güçlü bir irade ve yoğun bir varlık taşırsın; hayat seni yeniden doğar gibi değiştirebilir. Kontrolü bırakmayı öğrenmek bu gücü daha sağlıklı kılar.",
+"uyum": "Zorlukların içinden güçlenerek çıkma yeteneğin vardır. Kararlılığın ve sezgin, anlamlı bir hedefe yöneldiğinde derin etki yaratabilir.",
+"zor": "Güç mücadeleleri ve ya hep ya hiç tavrı seni yorabilir. Karşındakini yenmeden de güçlü kalabileceğini görmek büyük bir dönüşümdür."},
+"ay-merkur": {
+"kav": "Duygu ve düşünce birlikte çalışır; hissettiğini kolayca söze dökebilirsin. Ruh halin yargılarını boyadığında biraz bekleyip yeniden bakmak iyi gelir.",
+"uyum": "Kalbinle aklın arasında rahat bir köprü var; dinler, anlar ve güzel anlatırsın. Yakınların seninle konuşurken kendini duyulmuş hissedebilir.",
+"zor": "Aklın bir şey derken içinden başka bir ses yükselebilir. Hemen açıklamaya ya da tartışmaya geçmeden önce duyguna isim vermek gerginliği azaltır."},
+"ay-venus": {
+"kav": "Şefkatli, sıcak ve güzelliğe duyarlı bir yanın var; yakınlık senin için besindir. Huzur uğruna rahatsızlığı saklama eğilimine dikkat edebilirsin.",
+"uyum": "Sevgi vermek ve almak görece doğal gelir, ortamları yumuşatırsın. Ev, sanat ve dostluk ruhunu dengeleyen keyifli kaynaklar olabilir.",
+"zor": "Güven ihtiyacınla hoşlandığın şeyler birbirine ters düşebilir. İlgi beklerken surat asmak yerine isteğini söylemek kırgınlığı azaltır."},
+"ay-mars": {
+"kav": "Duyguların hızlı parlar ve eyleme dönüşür; korumacı ve cesursundur. Alınganlıkla öfke birleştiğinde tepki vermeden önce mola işe yarar.",
+"uyum": "İçgüdülerine güvenip zamanında harekete geçebilirsin. Sevdiklerin için mücadele ederken sıcaklığını ve cesaretini birlikte gösterirsin.",
+"zor": "İç gerginlik sabırsızlık ya da ani tartışmalar olarak çıkabilir. Neyin incittiğini fark etmek, savunmaya geçmenin önüne geçmene yardım eder."},
+"ay-jupiter": {
+"kav": "Duyguların geniş ve cömerttir; iyimserliğin insanları ısıtır. Hisler büyüdükçe tepkiler de büyüyebilir, ölçü burada dostundur.",
+"uyum": "İçinde kolay tazelenen bir umut ve güven duygusu vardır. Yardımseverliğin ve neşen ilişkilerinde doğal bir ferahlık yaratır.",
+"zor": "Rahatlamak için aşırıya kaçabilir ya da fazla söz verebilirsin. Büyük duyguların altında gerçekte neye ihtiyaç duyduğunu sormak denge getirir."},
+"ay-saturn": {
+"kav": "Duygularını kontrollü yaşar, kolay açılmazsın; güvenilirliğin güçlüdür. Kendi ihtiyacını zayıflık saymamak yalnızlık hissini hafifletebilir.",
+"uyum": "Sakin kalma ve duygusal sorumluluk alma yeteneğin vardır. Sözünü tutan, zor zamanda dayanak olan biri olabilirsin.",
+"zor": "Sevgiyi hak etmen gerektiği duygusu ya da içe kapanma görülebilir. Küçük adımlarla destek istemek, zamanla daha sağlam bir iç güven kurar."},
+"ay-uranus": {
+"kav": "Duyguların ani ve özgür ruhludur; tekdüzelik seni çabuk sıkar. Yakınlıkta alan ihtiyacını anlatmak karşındakinin şaşırmasını önler.",
+"uyum": "Değişime duygusal olarak uyum sağlayabilir, farklı yaşam biçimlerini rahatça kabul edersin. Sezgilerin yenilik anlarında yol gösterebilir.",
+"zor": "Bağlanma ve kaçma istekleri arasında gidip gelebilirsin. Huzursuzluk yükseldiğinde her şeyi değiştirmeden önce biraz nefes almak faydalıdır."},
+"ay-neptun": {
+"kav": "Çok hassas, hayalci ve merhametli bir duygu dünyan var. Başkasının hissiyle kendi hissini ayırmak için sessiz zaman gerekebilir.",
+"uyum": "Sezgin ve empatin yumuşakça akar; müzik, sanat ve yardımlaşma seni besleyebilir. İnsanların söylemediğini hissetme yeteneğin olabilir.",
+"zor": "Beklentiler ve varsayımlar duygularını bulandırabilir. Kurtarıcı rolüne girmeden önce sınırını ve gerçekte ne olduğunu netleştirmek yerindedir."},
+"ay-pluton": {
+"kav": "Duyguları en derin haliyle yaşarsın; sezgin güçlü, bağlılığın yoğundur. Güvensizlik anlarında sahiplenme ya da kapanma eğilimi belirebilir.",
+"uyum": "Zor duygularla yüzleşip toparlanabilirsin ve başkalarına da derinden eşlik edersin. Bu dayanıklılık yakın ilişkilerine gerçeklik katar.",
+"zor": "Kıskançlık, kontrol isteği ya da yoğun iniş çıkışlar zorlayabilir. Duyguyu silah yapmadan paylaşmayı öğrenmek büyük rahatlama sağlar."},
+"merkur-venus": {
+"kav": "Zarif bir anlatımın ve güzele açık bir zihnin var. Diplomatik konuşursun, ancak hoş görünmek için gerçeği fazla yumuşatmamaya bakabilirsin.",
+"uyum": "Sözlerin insanları rahatlatır, yazı ve sanata yatkınlık gösterebilirsin. Fikir ayrılıklarında orta yolu bulmak sana kolay gelebilir.",
+"zor": "Düşündüğünle hoşa gideceğini sandığın arasında kalabilirsin. Nazik ama açık bir dil, bu iki yanını buluşturur."},
+"merkur-mars": {
+"kav": "Keskin, hızlı ve cesur bir zihne sahipsin; tartışmaktan çekinmezsin. Sabırsız yanıtlar niyetinden daha kırıcı olabilir.",
+"uyum": "Fikirlerini eyleme kolayca çevirir, kararlı ve net konuşursun. Sorun çözmede çabukluk güçlü yanlarından biri olabilir.",
+"zor": "Sözlü atışmalar ve acele hükümler başını ağrıtabilir. Cevabı bir süre bekletmek, zekanın iğneden çok araca dönüşmesini sağlar."},
+"merkur-jupiter": {
+"kav": "Büyük fikirlere ve öğrenmeye iştahlı bir zihnin var. Coşkuyla anlatırsın, ayrıntıları kontrol etmek sözünün ağırlığını artırır.",
+"uyum": "Bütünü görür, bilgiyi anlamla birleştirirsin. Anlatma ve öğretme becerin yeni insanlarla köprü kurmana yardım edebilir.",
+"zor": "Fazla genelleme ya da abartı düşüncelerini dağıtabilir. İnandığın fikri karşı görüşle sınamak yargını olgunlaştırır."},
+"merkur-saturn": {
+"kav": "Ciddi, dikkatli ve sistemli düşünürsün; yüzeysel bilgi yetmez. Hata korkusu konuşmanı kısıyorsa hazır olmayı biraz yeterli sayabilirsin.",
+"uyum": "Odaklanma ve planlama becerin güçlenir, karmaşık konuları sabırla çözersin. Ölçülü sözlerin güven uyandırabilir.",
+"zor": "Zihinsel yetersizlik kaygısı ya da karamsar düşünceler seni yavaşlatabilir. Düzenli pratik ve adil bir iç ses bu alanı güçlendirir."},
+"merkur-uranus": {
+"kav": "Parlak, sıra dışı ve çok hızlı fikirler üretirsin. Zihnin yerinde durmadığında düşünceyi tamamlamak için not almak işe yarar.",
+"uyum": "Yeniliği çabuk kavrar, özgün çözümler bulursun. Farklı alanlar arasında beklenmedik bağlantılar kurmak sana keyif verebilir.",
+"zor": "Aykırı çıkma isteği ya da dağınık bir zihin iletişimi zorlaştırabilir. Fikrini sade adımlarla anlatmak anlaşılmanı kolaylaştırır."},
+"merkur-neptun": {
+"kav": "Sezgisel ve imgelerle dolu bir düşünce biçimin var. Yaratıcılık parlar, fakat somut bilgileri yazıp teyit etmek karışıklığı önler.",
+"uyum": "Mantığınla hayal gücün birlikte çalışabilir; şiirsel ve anlayışlı bir anlatım geliştirirsin. İnce tonları yakalamak sana kolay gelir.",
+"zor": "Unutkanlık, yanlış anlama ya da duymak istediğini duyma eğilimi olabilir. Önemli konularda açık soru sormak seni korur."},
+"merkur-pluton": {
+"kav": "Derine inen, araştırmacı ve ikna edici bir zihnin var. Bir düşünceye kilitlendiğinde başka açıdan bakmayı hatırlamak gerekir.",
+"uyum": "Gizli kalmış ayrıntıları fark eder, odaklanarak gerçeğe ulaşırsın. Sözlerin insanlarda değişim başlatabilecek güçte olabilir.",
+"zor": "Şüphecilik, takıntılı düşünme ya da keskin eleştiri görülebilir. Sezdiğini kanıt saymadan önce sormak ilişkilerini korur."},
+"venus-mars": {
+"kav": "Çekim gücün ve tutkun canlıdır; sevgiyle isteği birlikte yaşarsın. İlişkilerde heyecan ararken sabır ve nezaketi de masada tutmak iyi olur.",
+"uyum": "Vermekle istemek, yumuşaklıkla cesaret arasında doğal bir denge var. Yaratıcılığın ve sevgi dilin akıcı biçimde ifade bulabilir.",
+"zor": "Yakınlık isteğiyle bağımsızlık ya da çatışma dürtüsü çekişebilir. Tutkuyu gerginlikle karıştırmadan konuşmak daha doyurucu bağlar kurar."},
+"venus-jupiter": {
+"kav": "Sevgide ve zevkte cömertsin; neşen çevrene yayılır. Hoş olanı fazla istemek ölçüyü kaçırmana ya da aşırı beklentiye yol açabilir.",
+"uyum": "Sosyal sıcaklığın ve iyi niyetin insanları sana yaklaştırır. Farklı kültürler ve sanat keyifli gelişim kapıları sunabilir.",
+"zor": "Kusursuz bir aşk ya da sürekli keyif arayışı tatminsizlik yaratabilir. Elindekini fark etmek coşkuna derinlik katar."},
+"venus-saturn": {
+"kav": "Sevgiyi ciddiye alır, sadakati önemsersin; duygularını temkinle gösterebilirsin. Zamanla güven oluştuğunda bağlılığın çok sağlam olur.",
+"uyum": "Kalıcı ilişkiler kurmak ve zevkini emekle geliştirmek sana uygundur. Sözünle davranışın tutarlı olduğu için güven verirsin.",
+"zor": "Reddedilme kaygısı ya da sevilmediğin hissi mesafeye dönüşebilir. Öz değerini büyüttükçe yakınlığa daha rahat izin verirsin."},
+"venus-uranus": {
+"kav": "Sevgide özgürlük ve yenilik ararsın; sıra dışı olan çekici gelir. Heyecan azaldığında kopmadan yenilenme yollarını düşünebilirsin.",
+"uyum": "İlişkilerde hem alan tanır hem canlılık katarsın. Alışılmadık zevklerin ve dostlukların hayatını renklendirebilir.",
+"zor": "Bağlılık sıkışma gibi hissedilip ani soğumalar doğurabilir. Alan ihtiyacını dürüstçe konuşmak gel gitleri yumuşatır."},
+"venus-neptun": {
+"kav": "Romantik, sanatlı ve şefkatli bir sevgi anlayışın var. İdealleştirme güçlü olabilir, karşındakini zaman içinde tanımak gerekir.",
+"uyum": "Güzelliği sezgiyle yakalar, sevgini incelikle sunarsın. Müzik, sanat ya da gönüllülük kalbine iyi gelebilir.",
+"zor": "Hayal kırıklığı, belirsiz bağlar ya da fazla fedakarlık riski vardır. Sözlerden çok davranışa bakmak sana netlik kazandırır."},
+"venus-pluton": {
+"kav": "Sevdiğinde yoğun ve tümden bağlanırsın; çekim gücün derindir. Sahiplenme ile bağlılığı ayırmak bu yoğunluğu sağlıklı tutar.",
+"uyum": "Derin, sadık ve dönüştürücü bağlar kurabilirsin. Yaratıcılığına tutku katmak güçlü eserlere dönüşebilir.",
+"zor": "Kıskançlık, takılıp kalma ya da güç oyunları ilişkileri zorlayabilir. Kaybetme korkusunu açıkça fark etmek ilk rahatlatıcı adımdır."},
+"mars-jupiter": {
+"kav": "Büyük bir girişim enerjin ve cesaretin var; harekete geçmeyi seversin. Riskleri küçümsememek coşkunun boşa gitmesini önler.",
+"uyum": "Zamanlaman ve özgüvenin birbirini destekleyebilir, hedeflerine hevesle yürürsün. Takım kurup insanları yüreklendirmek sana yakışır.",
+"zor": "Aşırı atılganlık, sabırsızlık ya da fazla yüklenme görülebilir. Büyük isteği planla ve dinlenme payıyla birlikte taşımak faydalıdır."},
+"mars-saturn": {
+"kav": "Enerjini sıkı bir kontrol altında kullanırsın; dayanıklı ve sebatlı olabilirsin. Gaz ve fren aynı anda basılıyken gerilim birikebilir.",
+"uyum": "Cesaretle sabır birleşir; zor işleri adım adım tamamlayabilirsin. Disiplinli çaban uzun vadede görünür bir ustalık kazandırır.",
+"zor": "Engellenmiş hissetmek öfke ya da vazgeçme isteği yaratabilir. Küçük ve düzenli ilerleme, birikmiş gücü yapıcı yola sokar."},
+"mars-uranus": {
+"kav": "Ani, cesur ve özgürlükçü bir hareket tarzın var. Heyecanla atılmadan önce kısa bir kontrol yapmak gereksiz sakarlık ve kopuşları azaltır.",
+"uyum": "Yeni yollar denemekten çekinmez, hızlı uyum sağlarsın. Özgün bir fikri uygulamaya geçirmek için taze bir enerji bulursun.",
+"zor": "Sabırsız isyan ve beklenmedik patlamalar yaşanabilir. Bedenini hareket ettirmek ve özgürlük ihtiyacını önceden söylemek dengeler."},
+"mars-neptun": {
+"kav": "Eylemlerin hayal, ilham ve merhametle yönlenebilir. Amaç belirsiz kaldığında enerji dağılır, somut bir sonraki adım yardımcı olur.",
+"uyum": "İdeallerin için yumuşak ama etkili biçimde çabalarsın. Sanat, dans ya da yardım çalışmaları enerjini güzelce akıtabilir.",
+"zor": "Kararsızlık, dolaylı öfke ya da boşa emek verme hissi olabilir. Ne istediğini açıkça adlandırmak gücünü geri toplar."},
+"mars-pluton": {
+"kav": "Olağanüstü bir irade ve yoğunlukla hedefe kilitlenebilirsin. Bu güç onarıcı ya da zorlayıcı olabilir; nereye yönelttiğin belirleyicidir.",
+"uyum": "Kriz anında cesur ve stratejik davranabilirsin. Derinlikli bir hedef için uzun süre emek verme kapasiten güçlüdür.",
+"zor": "Güç savaşları ve bastırılıp birden taşan öfke görülebilir. Kontrolü kaybetmeden mola istemek gerçek bir güç göstergesidir."},
+"jupiter-saturn": {
+"kav": "Genişleme isteğinle temkin bir arada çalışır; büyük hayalleri yapıya kavuşturabilirsin. Kimi zaman cesaret ile kaygı arasında durabilirsin.",
+"uyum": "Umut ile gerçekçilik dengelidir; uzun vadeli planları sabırla büyütürsün. Ölçülü iyimserliğin çevrene güven verebilir.",
+"zor": "Bir yanın atılmak, diğeri beklemek ister. Fırsatı küçük denemelerle sınamak bu çekişmeyi verimli bir ayara dönüştürür."},
+"jupiter-uranus": {
+"kav": "Özgürlük, keşif ve yeni fikirler seni coşturur. Ani fırsat hissine kapılmadan önce ayrıntılara bakmak yerinde olur.",
+"uyum": "Değişimden umut çıkarır, ufkunu cesurca genişletirsin. Yenilikçi bir çevre gelişimini hızlandırabilir.",
+"zor": "Sürekli yeni bir ufka koşma isteği istikrarı zorlayabilir. Hangi özgürlüğün seni gerçekten büyüttüğünü seçmek faydalıdır."},
+"jupiter-neptun": {
+"kav": "Geniş bir hayal gücü ve güçlü idealler taşırsın. İnanmak güzel olsa da fazla iyimserlik gerçekleri örtebilir.",
+"uyum": "Merhametin ve anlam arayışın birbirini besler. Sanat, ruhsal merak ya da iyilik işleri sana doyum sunabilir.",
+"zor": "Büyük beklentiler hayal kırıklığına ya da kolay kanmaya yol açabilir. Somut bilgi istemek idealini korumana yardım eder."},
+"jupiter-pluton": {
+"kav": "Büyük etki yaratma ve derinlemesine gelişme isteğin güçlüdür. Hırsını anlamlı bir değere bağlamak onu daha yapıcı kılar.",
+"uyum": "Kendini dönüştürerek büyüyebilir, zor işlerde inancını koruyabilirsin. İkna gücün topluluklara katkı sunabilir.",
+"zor": "Haklı çıkma ya da daha fazlasını isteme dürtüsü ölçüyü aşabilir. Gücünü paylaşmak ve sorgulanmaya açık kalmak denge getirir."},
+"saturn-uranus": {
+"kav": "Gelenek ile yenilik sende birleşir; yeni bir fikri kalıcı yapıya çevirebilirsin. İçteki fren ve isyan zaman zaman çatışabilir.",
+"uyum": "Değişimi plana bağlamayı bilirsin, hem sağlam hem yenilikçi davranırsın. Bu denge karmaşık dönemlerde işe yarar.",
+"zor": "Güvenlik ihtiyacı ile özgürlük isteği seni gerebilir. Her şeyi yıkmadan bir alanı yenilemekle başlamak rahatlatır."},
+"saturn-neptun": {
+"kav": "Hayal ile gerçek aynı noktada buluşur; idealine emek verebilirsin. Belirsizlik kaygıyı artırdığında somut adımlara dönmek iyi gelir.",
+"uyum": "İlhamını disiplinle şekillendirme yeteneğin vardır. Merhametli ama ayakları yere basan bir tutum geliştirebilirsin.",
+"zor": "Kuşku, hayal kırıklığı ya da yönsüzlük hissi yaşanabilir. Beklentiyi gerçekçi parçalara ayırmak umudunu korur."},
+"saturn-pluton": {
+"kav": "Ağır yükleri taşıyabilen, derin bir dayanıklılığın var. Her şeyi kontrol etmeye çalışmak seni sertleştirebilir.",
+"uyum": "Sabır ve irade birleşince köklü değişimleri sağlam biçimde yürütebilirsin. Krizlerde yapı kurma becerin belirginleşir.",
+"zor": "Baskı, korku ya da otoriteyle güç çekişmesi hissedebilirsin. Neyi değiştirebileceğini ayırt etmek yükünü hafifletir."},
+"uranus-neptun": {
+"kav": "Yeniliği ve idealleri birleştirme isteği, seninle yakın yıllarda doğan bir kuşağın ortak teması olarak haritanda yer alır.",
+"uyum": "Kuşağınla paylaştığın bu uyum, teknoloji ya da toplumsal değişimi hayal gücüyle birlikte düşünmeye yatkınlık verebilir.",
+"zor": "Kuşağınla paylaştığın bu gerilim, özgürlük isteği ile ortak ideallerin birbirine karıştığı bir arayış hissettirebilir."},
+"uranus-pluton": {
+"kav": "Köklü yenilenme isteği, seninle aynı dönemde doğan bir kuşağın ortak özelliğidir ve eski düzenleri sorgulamaya yöneltebilir.",
+"uyum": "Kuşağınla ortak olan bu açı, değişimi fırsata çevirme ve toplumsal yenilenmeye katkı verme yatkınlığı taşır.",
+"zor": "Kuşağınla paylaştığın bu gerilim, otoriteye karşı ani ve sert bir değişim isteği olarak kendini gösterebilir."},
+"neptun-pluton": {
+"kav": "Derin ideallerin ve ruhsal dönüşümün birleştiği bu açı, bütün bir kuşağın paylaştığı çok nadir bir arka plandır.",
+"uyum": "Kuşağınla ortak bu uyum, insanlığın değerlerini sessizce dönüştürmeye ve derin anlam aramaya açıklık verebilir.",
+"zor": "Kuşağınla paylaştığın bu gerilim, inançlarla güç ilişkileri arasında uzun süren bir sorgulamayı anlatır."}
+}
+}

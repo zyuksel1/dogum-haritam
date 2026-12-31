@@ -1,0 +1,682 @@
+{
+ "burc": {
+  "koc": {
+   "ozet": "Koç, başlatan ve öne atılan bir enerjidir. Ne istediğini hızlıca fark eder, beklemek yerine denemeyi seçer; sabır ise sonradan öğrendiği bir şeydir.",
+   "guclu": [
+    "cesurca ilk adımı atmak",
+    "dürüst ve açık sözlü olmak",
+    "düşünce hızla toparlanmak"
+   ],
+   "zor": [
+    "çabuk sabırsızlanmak",
+    "başladığını yarım bırakmak",
+    "sert çıkış yapmak"
+   ],
+   "tarz": "hızlı, cesur ve sonucu beklemeden"
+  },
+  "boga": {
+   "ozet": "Boğa, sağlamlık, huzur ve elle tutulur sonuçlar arar. Ağır ilerler ama kurduğu şeyi korur; rahatlık, lezzet ve güzellik onun için gerçek ihtiyaçlardır.",
+   "guclu": [
+    "sabırla sürdürmek",
+    "güven veren bir duruş",
+    "güzeli ve kaliteyi sezmek"
+   ],
+   "zor": [
+    "değişime direnmek",
+    "inatlaşmak",
+    "konfora fazla tutunmak"
+   ],
+   "tarz": "sakin, sabırlı ve sağlamcı bir tavırla"
+  },
+  "ikizler": {
+   "ozet": "İkizler merak eden, soran ve bağlantı kuran burçtur. Bilgiyi toplayıp paylaşmayı sever, aynı anda birkaç konuyla ilgilenebilir.",
+   "guclu": [
+    "kolay iletişim kurmak",
+    "hızlı öğrenmek",
+    "duruma göre uyum sağlamak"
+   ],
+   "zor": [
+    "dikkatin dağılması",
+    "kararsız kalmak",
+    "duyguyu akılla geçiştirmek"
+   ],
+   "tarz": "meraklı, konuşkan ve seçenekleri deneyerek"
+  },
+  "yengec": {
+   "ozet": "Yengeç duygularla, aidiyetle ve korumayla ilgilidir. Ortamın havasını hemen sezer; güvende hissettiğinde çok sıcak ve verici, hissetmediğinde kabuğuna çekilen biri olabilir.",
+   "guclu": [
+    "şefkatle sahip çıkmak",
+    "güçlü sezgi ve hafıza",
+    "yuva hissi yaratmak"
+   ],
+   "zor": [
+    "alınganlık",
+    "geçmişe takılmak",
+    "isteğini dolaylı anlatmak"
+   ],
+   "tarz": "duyarlı, koruyucu ve önce güven arayarak"
+  },
+  "aslan": {
+   "ozet": "Aslan sıcaklık, yaratıcılık ve görünür olma isteği taşır. Sevdiğine cömertçe verir, yaptığı şeyin fark edilmesinden de güç alır.",
+   "guclu": [
+    "içten bir cömertlik",
+    "yaratıcı ifade",
+    "insanlara moral vermek"
+   ],
+   "zor": [
+    "gururun incinmesi",
+    "ilgi beklentisi",
+    "kontrolü bırakmakta zorlanmak"
+   ],
+   "tarz": "içten, gösterişli ve gönlünü ortaya koyarak"
+  },
+  "basak": {
+   "ozet": "Başak ayrıntıyı gören, düzelten ve işe yarar olmayı önemseyen burçtur. Sevgisini çoğu zaman yardım ederek ve küçük şeyleri hatırlayarak gösterir.",
+   "guclu": [
+    "dikkatli gözlem",
+    "pratik çözüm üretmek",
+    "emek vererek destek olmak"
+   ],
+   "zor": [
+    "kendini fazla eleştirmek",
+    "küçük kusura takılmak",
+    "endişeyle kurcalamak"
+   ],
+   "tarz": "titiz, düşünceli ve işe yarar olmaya çalışarak"
+  },
+  "terazi": {
+   "ozet": "Terazi denge, adalet ve ilişki üzerine kuruludur. Karşı tarafı da hesaba katar, uyumlu ve güzel bir ortam ister; karar vermek bu yüzden bazen uzayabilir.",
+   "guclu": [
+    "nazik ve diplomatik olmak",
+    "iki tarafı da görmek",
+    "estetik göz"
+   ],
+   "zor": [
+    "hayır diyememek",
+    "kararı ertelemek",
+    "onay ihtiyacı"
+   ],
+   "tarz": "nazik, dengeli ve karşındakini de gözeterek"
+  },
+  "akrep": {
+   "ozet": "Akrep yüzeyde kalmayı sevmeyen, derine inen bir enerjidir. Bağlandığında yoğun bağlanır, güvenini ise kolay vermez.",
+   "guclu": [
+    "sezgiyle gerçeği görmek",
+    "kararlılık ve sadakat",
+    "krizde ayakta kalmak"
+   ],
+   "zor": [
+    "kuşkuya kapılmak",
+    "kin tutmak",
+    "her şeyi kontrol etme isteği"
+   ],
+   "tarz": "derin, kararlı ve kartlarını hemen açmadan"
+  },
+  "yay": {
+   "ozet": "Yay genişlemek, anlamak ve özgürce dolaşmak ister. İyimserdir, büyük resme bakar; dar kalıplar onu çabuk sıkar.",
+   "guclu": [
+    "umut ve neşe taşımak",
+    "açık sözlülük",
+    "yeni ufuklara cesaret etmek"
+   ],
+   "zor": [
+    "ölçüyü kaçırmak",
+    "ayrıntıyı atlamak",
+    "bazen patavatsız olmak"
+   ],
+   "tarz": "iyimser, özgür ve büyük resme bakarak"
+  },
+  "oglak": {
+   "ozet": "Oğlak hedef koyan, sorumluluk alan ve zamana güvenen burçtur. Ciddi görünse de kuru bir mizahı ve sevdiklerine karşı sessiz bir bağlılığı vardır.",
+   "guclu": [
+    "disiplinli çalışmak",
+    "uzun vadeli plan",
+    "sözünün arkasında durmak"
+   ],
+   "zor": [
+    "kendine sert davranmak",
+    "duyguyu saklamak",
+    "işi her şeyin önüne koymak"
+   ],
+   "tarz": "planlı, ciddi ve adım adım ilerleyerek"
+  },
+  "kova": {
+   "ozet": "Kova kendi yolunu çizen, toplumu ve geleceği düşünen burçtur. Arkadaşlığa önem verir ama kendi alanına ve fikrine dokunulmasını istemez.",
+   "guclu": [
+    "özgün düşünmek",
+    "eşitlikçi davranmak",
+    "kalabalığa uymadan durabilmek"
+   ],
+   "zor": [
+    "duygusal mesafe",
+    "fikrinde diretmek",
+    "aykırılık için aykırılık"
+   ],
+   "tarz": "özgün, mesafeli ve kendi kurallarınla"
+  },
+  "balik": {
+   "ozet": "Balık hayal gücü, empati ve akışla ilgilidir. Başkalarının duygusunu sünger gibi çekebilir; sanat, müzik ya da sessizlik ona iyi gelir.",
+   "guclu": [
+    "derin empati",
+    "zengin hayal gücü",
+    "affedebilmek"
+   ],
+   "zor": [
+    "sınır koyamamak",
+    "gerçeklerden kaçmak",
+    "kafa karışıklığı"
+   ],
+   "tarz": "yumuşak, sezgisel ve akışa bırakarak"
+  }
+ },
+ "yukselen": {
+  "koc": "İlk bakışta canlı, doğrudan ve biraz aceleci biri gibi görünebilirsin. Bir işe uzun uzun düşünerek değil, içine atlayarak başlarsın ve yolda öğrenirsin. Hayatı kendi adımlarınla açılacak bir yol gibi görme eğilimindesin. Rekabet seni uyandırır, fakat her kapıyı omuzla açmak gerekmediğini zamanla fark edersin.",
+  "boga": "İnsanlar seni genellikle sakin, ayakları yere basan ve güvenilir bulabilir. Yeni bir şeye girmeden önce tartarsın; bir kez başladın mı kolay vazgeçmezsin. Hayattan acele değil, tadını çıkararak geçmeyi beklersin. Ani değişiklikler seni gerebilir, kendi ritmine saygı gösterildiğinde en iyi halin ortaya çıkar.",
+  "ikizler": "Çevrene hareketli, sohbeti kolay ve meraklı bir izlenim verirsin. Başlarken önce sorar, okur, birilerine danışırsın; birkaç yolu yan yana denemek sana doğal gelir. Hayat senin için öğrenilecek bir sürü küçük keşiften oluşur. Zihnin hiç susmadığında ise tek bir konuda kalmak emek isteyebilir.",
+  "yengec": "İlk anda yumuşak, temkinli ve karşısındakini yoklayan biri gibi durabilirsin. Yeni ortamda önce havayı koklar, rahat hissedince açılırsın. İşlere yan yan yaklaşman, kendini koruma biçimindir. Hayata duygularınla yön verirsin; ruh halin değiştikçe dışarıya verdiğin izlenim de değişebilir.",
+  "aslan": "Bir yere girdiğinde sıcaklığın ve kendine has duruşun fark edilebilir. Yeni şeylere heyecanla ve biraz sahneye çıkar gibi başlarsın. Hayatı anlamlı bir hikaye gibi yaşamak, iz bırakmak istersin. Takdir görmediğinde sönebilirsin; değerini yalnızca alkışa bağlamamak seni rahatlatır.",
+  "basak": "Dışarıdan derli toplu, gözlemci ve biraz çekingen görünebilirsin. Başlamadan önce ayrıntıları öğrenmek, hazırlıklı olmak istersin. Hayata sürekli iyileştirilebilecek bir şey gibi yaklaşırsın ve yardım etmek sana iyi gelir. Kusursuz hazır olmayı beklemek bazen ilk adımı geciktirebilir.",
+  "terazi": "Nazik, hoş ve uzlaşmacı bir ilk izlenim bırakma eğilimindesin. Bir işe girişirken başkasının fikrini duymak ya da yanında biri olmasını istersin. Hayatta uyum ve adalet ararsın; kaba ortamlar seni yorar. Herkesi memnun etmeye çalışırken kendi tercihini unutmamaya dikkat etmen gerekebilir.",
+  "akrep": "İnsanlar seni yoğun, dikkatli ve biraz gizemli bulabilir; çok konuşmadan çok şey fark edersin. Bir şeye başladığında ya tam girersin ya da hiç girmezsin. Hayatı dönüşümlerle ilerleyen bir süreç gibi yaşayabilirsin. Kendini korumak için duvar örmek kolayındır, güvendiğine kapı aralamak ise kıymetlidir.",
+  "yay": "Neşeli, rahat ve açık sözlü biri olarak algılanabilirsin. Yeni şeylere iyimserlikle atılır, işin nasıl yürüyeceğini yolda çözeceğine güvenirsin. Hayat senin için gezilecek, anlaşılacak geniş bir alandır. Verdiğin sözleri gerçek zamanına göre tartmak, heyecanın yarı yolda kalmasını önler.",
+  "oglak": "Yaşından olgun, mesafeli ve ne yaptığını bilen biri izlenimi verebilirsin. Başlangıçlarında temkinlisindir: hedefi, süreyi ve bedelini görmek istersin. Hayatı tırmanılacak bir yokuş gibi ciddiye alma eğilimindesin. Zaman geçtikçe hafiflemen ve kendine daha çok izin vermen beklenebilir.",
+  "kova": "Farklı, bağımsız ve dostane ama biraz uzaktan bakan bir hava taşıyabilirsin. İşleri herkesin yaptığı gibi yapmak yerine kendi yöntemini denersin. Hayata bir gözlemci merakıyla yaklaşır, geleceğe dönük fikirlerden beslenirsin. Sürpriz kararların çevreni şaşırtabilir; nedenini anlatmak bağ kurmanı kolaylaştırır.",
+  "balik": "Yumuşak bakışlı, anlayışlı ve hayalci bir ilk izlenim bırakabilirsin. Başlangıçlarında net planlardan çok içine doğan sese uyarsın. Ortama göre renk değiştirebilir, insanların sende kendi beklentisini gördüğünü fark edebilirsin. Hayatı sezgiyle akan bir şey gibi yaşarken sınırlarını belirlemek seni korur."
+ },
+ "mc": {
+  "koc": "Kariyerde kendi başına karar alabildiğin, yeni bir şeyi başlatan roller seni çekebilir. Dışarıdan atak ve öncü biri olarak tanınma eğilimindesin; yarışın olduğu alanlarda motive olabilirsin.",
+  "boga": "Emeğinin somut karşılığını gördüğün, istikrarlı ve kalite isteyen işlere yönelebilirsin. Toplum içinde güvenilir, zevkli ve işini sağlam yapan biri olarak anılmak sana uygun düşer.",
+  "ikizler": "Yazmak, anlatmak, öğretmek ya da insanları ve bilgiyi buluşturmak içeren yollar sana hitap edebilir. Tek bir unvana sığmayan, çok yönlü ve ağzı laf yapan biri olarak görülebilirsin.",
+  "yengec": "İnsanlara bakım, destek ya da aidiyet duygusu sunan işlerde anlam bulabilirsin. Mesleğinde koruyucu ve sıcak bir imaj bırakırsın; çalıştığın yerin aile gibi hissettirmesini isteyebilirsin.",
+  "aslan": "Yaratıcılığını ve liderliğini gösterebileceğin, imzanı taşıyan işler seni canlandırır. Göz önünde, kendine güvenen ve ilham veren biri olarak tanınma isteğin yüksek olabilir.",
+  "basak": "Analiz, düzenleme, ustalık ve faydalı hizmet gerektiren alanlarda parlayabilirsin. Titizliğinle ve sorunu çözen kişi olmanla bilinirsin; övünmeyi pek sevmesen de emeğin fark edilmeye değer.",
+  "terazi": "Tasarım, arabuluculuk, danışmanlık ya da ortaklıkla yürüyen işler sana uyabilir. Kamuya dönük yüzün nazik, adil ve estetik duygusu olan biri şeklinde okunabilir.",
+  "akrep": "Araştırma, derinlemesine inceleme ya da insanların zor anlarına dokunan işler ilgini çekebilir. Dışarıda güçlü, sır tutan ve işin özüne inen biri olarak algılanma eğilimindesin.",
+  "yay": "Eğitim, yayın, seyahat ya da farklı kültürlerle temas içeren bir yön sana geniş alan açabilir. Vizyonu olan, yol gösteren ve iyimser biri olarak tanınabilirsin.",
+  "oglak": "Uzun vadeli hedefler, yönetim ve adım adım yükselen yapılar sana uygun olabilir. Ciddi, sorumluluk sahibi ve otorite kazanan bir kamu imajı oluşturmaya yatkınsın.",
+  "kova": "Teknoloji, toplumsal fayda ya da alışılmışın dışındaki fikirler üzerine kurulu yollar seni çekebilir. Yenilikçi, bağımsız ve ekibe farklı bakış getiren biri olarak bilinirsin.",
+  "balik": "Sanat, hayal gücü ya da şefkat isteyen alanlarda kendini daha anlamlı hissedebilirsin. İmajın ilham veren ve duyarlı biri yönünde olabilir; yönünü netleştirmek zaman alsa da sezgin sana ipucu verir."
+ },
+ "ev": {
+  "1": {
+   "ad": "Benlik ve dış görünüş",
+   "konu": [
+    "ilk izlenim",
+    "görünüş",
+    "tavır",
+    "beden dili",
+    "başlangıçlar",
+    "kimlik"
+   ],
+   "anlam": "Dünyaya nasıl adım attığını ve insanların seni ilk anda nasıl gördüğünü anlatır. Haritadaki yükselen burç bu evin başlangıcıdır.",
+   "ornek": "Tanımadığın insanlarla dolu bir odaya girince hemen selam mı verdiğin yoksa köşeden izlediğin mi bu eve bakılarak yorumlanır.",
+   "bos": "Bu evde gezegen olmaması kimliğinin zayıf olduğu anlamına gelmez. Yükselen burcuna ve onu yöneten gezegenin nerede durduğuna bakılır."
+  },
+  "2": {
+   "ad": "Para ve öz değer",
+   "konu": [
+    "kazanç",
+    "harcama",
+    "sahip olunanlar",
+    "yetenekler",
+    "güvence",
+    "öz değer"
+   ],
+   "anlam": "Elindeki kaynakları, onları nasıl kullandığını ve kendini neye göre değerli hissettiğini gösterir. Para kadar becerilerin de buraya girer.",
+   "ornek": "Maaşın yatınca önce birikim mi ayırdığın yoksa kendine küçük bir hediye mi aldığın bu alanla ilgilidir.",
+   "bos": "Boş olması paranla ilgili bir eksiklik göstermez. Evin başındaki burç tutumunu, o burcun yöneticisi ise kaynağın hangi alandan beslendiğini anlatır."
+  },
+  "3": {
+   "ad": "İletişim ve yakın çevre",
+   "konu": [
+    "konuşma",
+    "yazma",
+    "öğrenme",
+    "kardeşler",
+    "komşular",
+    "kısa yolculuklar"
+   ],
+   "anlam": "Günlük konuşmalarını, düşünme biçimini ve burnunun dibindeki dünyayı kapsar. Kardeşler, kuzenler, mahalle ve okul yılları da buraya bağlanır.",
+   "ornek": "Aile grubuna uzun mesaj mı yazdığın yoksa tek emojiyle mi geçtiğin bu evin konusudur.",
+   "bos": "İletişiminin sönük olduğunu göstermez. Başlangıçtaki burç nasıl konuşup öğrendiğini, yöneticisi de aklının en çok nereye gittiğini tarif eder."
+  },
+  "4": {
+   "ad": "Yuva ve kökler",
+   "konu": [
+    "ev",
+    "aile",
+    "çocukluk",
+    "ait olmak",
+    "geçmiş",
+    "özel hayat"
+   ],
+   "anlam": "Nereden geldiğini, kendini nerede güvende hissettiğini ve kapı kapandığında nasıl biri olduğunu anlatır. Ailenden taşıdığın alışkanlıklar da burada okunur.",
+   "ornek": "Yorgun bir günün ardından seni toparlayan şeyin sıcak bir sofra mı yoksa sessiz bir oda mı olduğu bu eve aittir.",
+   "bos": "Ailenin önemsiz olduğu anlamı çıkmaz. Köklerinin tonunu evin burcu verir, yöneticisinin yeri ise yuva duygusunu hayatın hangi köşesinde aradığını gösterir."
+  },
+  "5": {
+   "ad": "Aşk, yaratıcılık ve keyif",
+   "konu": [
+    "flört",
+    "hobiler",
+    "oyun",
+    "yaratıcılık",
+    "çocuklar",
+    "neşe"
+   ],
+   "anlam": "Sırf hoşuna gittiği için yaptığın her şeyin alanıdır: aşık olmak, üretmek, oynamak, sahneye çıkmak. Çocuklarla kurduğun bağ da buradan okunur.",
+   "ornek": "Boş bir hafta sonunda resim yapmaya mı, dansa mı, sevdiğin biriyle gezmeye mi koştuğun bu evi anlatır.",
+   "bos": "Aşksız ya da yeteneksiz olacağın anlamına gelmez. Keyfi nasıl yaşadığını evin burcu, neşenin nereden beslendiğini yönetici gezegen gösterir."
+  },
+  "6": {
+   "ad": "Günlük düzen ve iş rutini",
+   "konu": [
+    "alışkanlıklar",
+    "günlük iş",
+    "düzen",
+    "hizmet",
+    "iş arkadaşları",
+    "evcil hayvanlar"
+   ],
+   "anlam": "Sıradan bir gününün nasıl aktığını, görevlerle ve küçük sorumluluklarla nasıl baş ettiğini gösterir. Sağlık tarafında yalnızca uyku, beslenme, hareket gibi günlük alışkanlıklar kastedilir.",
+   "ornek": "Sabah yapılacaklar listesiyle mi başladığın yoksa içinden geldiği sırayla mı ilerlediğin bu alandadır.",
+   "bos": "Düzensiz biri olacağını söylemez. Rutin tarzın evin burcundan, günlük enerjinin hangi konuya bağlandığı ise o burcun yöneticisinden anlaşılır."
+  },
+  "7": {
+   "ad": "İlişkiler ve ortaklıklar",
+   "konu": [
+    "uzun ilişki",
+    "evlilik",
+    "iş ortaklığı",
+    "anlaşmalar",
+    "karşıtlar",
+    "uzlaşma"
+   ],
+   "anlam": "Bire bir kurduğun ciddi bağları ve karşındakinde ne aradığını anlatır. Bazen kendinde fark etmediğin yanları da bu evden tanırsın.",
+   "ornek": "Bir arkadaşınla ortak iş yaparken işi nasıl paylaştığın ve anlaşmazlıkta ne yaptığın buraya girer.",
+   "bos": "Yalnız kalacağın ya da ilişkinin önemsiz olduğu anlamına asla gelmez. Evin başındaki burç aradığın nitelikleri, yöneticisi ise ilişkilerin hayatın hangi alanından filizlenebileceğini gösterir."
+  },
+  "8": {
+   "ad": "Derin bağlar ve dönüşüm",
+   "konu": [
+    "güven",
+    "yakınlık",
+    "ortak para",
+    "sırlar",
+    "kriz",
+    "yenilenme"
+   ],
+   "anlam": "Birine gerçekten açıldığında yaşananları, paylaşılan kaynakları ve seni değiştiren dönemleri kapsar. Borç, miras gibi başkasıyla iç içe geçen maddi konular da buradadır.",
+   "ornek": "Yakın biriyle ortak bir bütçe kurarken ya da sırrını anlatırken ne hissettiğin bu eve dokunur.",
+   "bos": "Derinlikten uzak olduğunu göstermez. Değişimlerle baş etme biçimin evin burcunda, bunun tetiklendiği alan yönetici gezegenin yerinde aranır."
+  },
+  "9": {
+   "ad": "Anlam, eğitim ve uzaklar",
+   "konu": [
+    "inanç",
+    "felsefe",
+    "yüksek öğrenim",
+    "yabancı kültürler",
+    "uzun yolculuk",
+    "yayın"
+   ],
+   "anlam": "Dünyaya hangi pencereden baktığını, neye inandığını ve ufkunu nasıl genişlettiğini anlatır.",
+   "ornek": "Yeni bir dil öğrenmeye başlaman ya da bambaşka bir ülkeyi merak etmen bu evin işidir.",
+   "bos": "Okuyamayacağın ya da gezemeyeceğin anlamına gelmez. Arayış biçimini evin burcu, ufkunu açan konuyu yönetici gezegen tarif eder."
+  },
+  "10": {
+   "ad": "Kariyer ve toplumdaki yer",
+   "konu": [
+    "meslek",
+    "hedef",
+    "itibar",
+    "sorumluluk",
+    "başarı",
+    "otorite"
+   ],
+   "anlam": "Uzun vadede neyle tanınmak istediğini ve toplum önündeki yüzünü gösterir. Haritanın en tepe noktası (MC, yani Tepe Noktası) çoğunlukla bu evle birlikte okunur.",
+   "ornek": "İnsanlar senden söz ederken hangi işi ya da hangi niteliği anmalarını istediğin bu alanda yatar.",
+   "bos": "Kariyerin olmayacağı anlamını taşımaz. Evin burcu hedefine yürüme tarzını, yöneticisi de mesleğin hangi alandan güç aldığını anlatır."
+  },
+  "11": {
+   "ad": "Arkadaşlar ve gelecek hayalleri",
+   "konu": [
+    "arkadaşlık",
+    "gruplar",
+    "topluluk",
+    "umutlar",
+    "ortak amaç",
+    "sosyal ağ"
+   ],
+   "anlam": "Kendini parçası hissettiğin grupları, dost seçimini ve ileriye dönük dileklerini kapsar.",
+   "ornek": "Bir gönüllü ekibe katılman ya da arkadaş grubunda plan yapan kişi olman buradan okunur.",
+   "bos": "Arkadaşsız kalacağını göstermez. Dostlukta ne aradığın evin burcundan, çevreni nerede bulduğun yönetici gezegenin konumundan anlaşılır."
+  },
+  "12": {
+   "ad": "İç dünya ve geri çekilme",
+   "konu": [
+    "bilinçaltı",
+    "rüyalar",
+    "yalnızlık",
+    "dinlenme",
+    "maneviyat",
+    "saklı korkular"
+   ],
+   "anlam": "Kimse bakmazken içinde dönenleri, sessizliğe ihtiyacını ve kendine bile zor itiraf ettiklerini anlatır. Karşılıksız yardım ve hayal gücü de buradadır.",
+   "ornek": "Kalabalık bir haftadan sonra tek başına yürüyüp kafanı boşaltma isteğin bu eve aittir.",
+   "bos": "İç dünyanın boş olduğu anlamına gelmez. Nasıl dinlenip toparlandığın evin burcunda, saklı konuların nereye bağlandığı yöneticisinde okunur."
+  }
+ },
+ "evburc": {
+  "1": {
+   "koc": "Kendini hareketle ve doğrudanlıkla ortaya koyma eğilimindesin. İnsanlar enerjini hemen hisseder; hızlı tepkilerin bazen niyetinden daha sert görünebilir. Spor ya da hareket seni tazeler.",
+   "boga": "Ağırbaşlı, rahat ve doğal bir duruşun olabilir. Görünüşünde ve davranışında sadelikle kaliteyi birleştirirsin, seni aceleye getirmek ise pek işe yaramaz.",
+   "ikizler": "Mimiklerin, soruların ve konuşkanlığınla dikkat çekebilirsin. Yaşından genç bir hava taşıman olası; her şeye yetişmeye çalışırken dağılabilirsin. Tek işe odaklanmak dengeyi getirir.",
+   "yengec": "Yumuşak ve koruyucu bir ilk izlenim bırakırsın. Ruh halin yüzünden okunabilir; yabancılara karşı temkinli, yakınlarına karşı kucaklayıcı olman beklenir. Tanıdık yüzler olunca çok rahatlarsın.",
+   "aslan": "Başını dik tutan, sıcak ve akılda kalan bir tavrın olabilir. Kendine özen göstermek sana iyi gelir, görmezden gelinmek ise beklenenden fazla kırar.",
+   "basak": "Sade, temiz ve dikkatli bir görünüm sergileme eğilimindesin. Önce gözlemler sonra konuşursun; aynaya ya da davranışına fazla eleştirel bakabilirsin. Kendine dost gözüyle bakmak iyi gelir.",
+   "terazi": "Zarif, güler yüzlü ve uzlaşmacı bir duruş seni tanımlayabilir. İnsanlar yanında rahatlar, sen de sevilmemek korkusuyla gerçek fikrini yumuşatabilirsin. Net bir hayır da zarif olabilir.",
+   "akrep": "Bakışların ve sessizliğin güçlü bir etki bırakabilir. Kendini kolay ele vermezsin; insanlar seni ya çok merak eder ya da çekingen davranır.",
+   "yay": "Rahat, neşeli ve açık bir beden dilin olabilir. Yeni insanlarla çabuk kaynaşırsın, düşünmeden söylediğin bir söz ortamı şaşırtabilir. Bu rahatlık çoğunlukla kapı açar.",
+   "oglak": "Ciddi, ölçülü ve güven veren bir izlenim bırakırsın. Gençken omuzlarında yük hissedebilir, yıllar geçtikçe kendinle daha barışık görünebilirsin. Mizahını gösterdiğinde buzlar çabuk erir.",
+   "kova": "Sıra dışı bir ayrıntıyla ya da bağımsız tavrınla ayırt edilebilirsin. Herkese arkadaşça davranırsın ama kendine yaklaşma mesafesini sen belirlersin. Kalıba sokulmaya çalışılınca geri çekilebilirsin.",
+   "balik": "Hayalci, nazik ve biraz tarifsiz bir havan olabilir. Bulunduğun ortamın duygusunu üstüne alırsın; kendine ait bir köşe seni toparlar. Kalabalıktan sonra dinlenmeye ihtiyaç duyabilirsin."
+  },
+  "2": {
+   "koc": "Parayı kendi çabanla kazanmak ve istediğin şeyi hemen almak isteyebilirsin. Girişken tarafın gelir yaratır, anlık harcamalar ise bir bekleme kuralı gerektirebilir.",
+   "boga": "Güvence senin için önemlidir: birikim, dayanıklı eşya ve iyi yemek seni rahatlatır. Değerini sahip olduklarınla ölçmemek dengeyi korur. Elle yaptığın işler de kazanca dönüşebilir.",
+   "ikizler": "Kazancın birden fazla beceriden ya da konuşma, yazma gibi yeteneklerden gelebilir. Harcamaların merakını izler; küçük alışverişlerin toplamını takip etmek işine yarar.",
+   "yengec": "Maddi güvenlik duygusal güvenliğe bağlanabilir. Ailen ve evin için kolay harcar, kötü gün kenarda bir şey olsun istersin. Kaygı bastırınca gereğinden fazla tutabilirsin.",
+   "aslan": "Kazandığını keyifle ve cömertçe kullanma eğilimindesin. Yaratıcılığın bir değer kaynağı olabilir; gösteriş için zorlanmak ise seni sıkıştırır. Sevdiklerine hediye almak seni mutlu eder.",
+   "basak": "Bütçeyi ayrıntısıyla takip etmeye ve emeğinle kazanmaya yatkınsın. Titizliğin seni korur, kendi yeteneğini küçümsemek ise hakkını istemeni zorlaştırabilir. Küçük bir tablo tutmak seni rahatlatabilir.",
+   "terazi": "Güzel şeylere para ayırmayı seversin, ortak kararlar da maddi düzenini etkiler. Nezaketten ötürü payını istemekten çekinmemen gerekir. Ortak masrafları baştan konuşmak huzur verir.",
+   "akrep": "Para konusunda ketum, stratejik ve kontrolcü olabilirsin. Zor dönemlerde kaynak yaratma gücün vardır; ya hep ya hiç tavrını yumuşatmak rahatlatır.",
+   "yay": "Bolluk geleceğine inanır, deneyime ve yolculuğa harcamaktan çekinmezsin. İyimserlik fırsat açar, hesabı sonraya bırakmak ise sıkıştırabilir. Kenara küçük bir pay ayırmak özgürlüğünü korur.",
+   "oglak": "Sabırlı biriktirme ve sağlam plan sana doğal gelir. Emeğinin karşılığı zamanla büyüyebilir; kendine harcarken suçluluk duymamayı öğrenmek isteyebilirsin. Uzun vadeli hedefler seni motive eder.",
+   "kova": "Gelir yolun alışılmışın dışında ya da inişli çıkışlı olabilir. Para sana özgürlük demektir, sahip olmaktan çok bağımsız kalmayı önemsersin. Düzenli küçük bir birikim bu özgürlüğü destekler.",
+   "balik": "Para ile ilişkin sezgisel ve dalgalı olabilir. Paylaşmayı seversin; nereye gittiğini yazıya dökmek hayallerine somut zemin kazandırır. Kolay borç vermeden önce bir gece bekle."
+  },
+  "3": {
+   "koc": "Aklına geleni hızlı ve net söylersin. Yakın çevrende tartışmayı başlatan sen olabilirsin; dinlemeye bir nefes pay bırakmak konuşmalarını güçlendirir. Kısa yolculuklar da sana enerji verir.",
+   "boga": "Yavaş düşünür, sağlam konuşursun. Bir bilgiyi sindirmeden benimsemezsin; yakın çevrenle istikrarlı, fakat bazen inatçı bir diyalog kurabilirsin. Sesini sakin tutman insanları rahatlatır.",
+   "ikizler": "Sohbet, mesaj ve yeni bilgi senin doğal alanın. Komşudan kuzene herkesle konu bulursun, derinleşmek için ise tek konuda kalmayı denemen gerekebilir.",
+   "yengec": "Duygunla düşünür, anıları ayrıntısıyla hatırlarsın. Kardeşlerine ve yakınlarına bakım veren dilin vardır, bir söze de uzun süre takılabilirsin. Aile haberleri moralini doğrudan etkileyebilir.",
+   "aslan": "Anlatırken hikayeyi canlandırır, insanları güldürürsün. Fikrine sahip çıkarsın; itiraz geldiğinde kişisel almamak sohbeti açık tutar. Yazmak ya da sunum yapmak keyif verebilir.",
+   "basak": "Sözcüklerini seçer, hataları hemen fark edersin. Pratik bilgi vermekte ustasın, düzeltme isteğin yakınlarına eleştiri gibi gelebilir. Takdir cümlesi eklemek sözünü yumuşatır.",
+   "terazi": "Karşılıklı konuşmayı ve orta yolu seversin. Yakın çevrende arabulucu olabilirsin, ama gerçek düşünceni gereğinden fazla süsleme. Yazdığın mesajı iki kez okuman olasıdır.",
+   "akrep": "Satır aralarını okur, yüzeysel sohbetten çabuk sıkılırsın. Araştırmacı bir zihnin var; iğneli bir cümlenin ne kadar iz bıraktığını gözetmen iyi olur.",
+   "yay": "Büyük fikirleri coşkuyla anlatır, dobra konuşursun. Öğrenmeyi macera gibi yaşarsın, ayrıntıları ve karşındakinin hassasiyetini atlayabilirsin. Başka şehirlerden gelen haberler merakını uyandırır.",
+   "oglak": "Ölçülü, düzenli ve konuya odaklı konuşursun. Çocukken ciddi görünmüş olabilirsin; sözüne güvenilir, duygunu eklemek ise seni yakınlaştırır. Öğrenirken sıralı bir yöntem sana yardım eder.",
+   "kova": "Özgün fikirler üretir, herkesin kabul ettiğini sorgularsın. Yakın çevrende şaşırtan yorumlar yapabilir, teknoloji ve yeni yöntemlerle kolay öğrenirsin. Arkadaş gruplarında fikir üreten kişi olabilirsin.",
+   "balik": "Görüntülerle, sezgiyle ve çağrışımla düşünürsün. Söylenmeyeni anlarsın, net bilgi gereken işlerde ise not almak karışıklığı önler. Müzik ya da şiirle kendini daha iyi anlatabilirsin."
+  },
+  "4": {
+   "koc": "Evde hareketli, bağımsız ve bazen gergin bir hava olabilir. Kendi düzenini kurmak erken yaşta önem kazanabilir; yuvan seni dinlendirdiği kadar harekete de geçirsin istersin.",
+   "boga": "Sakin, rahat ve kalıcı bir yuva arzusu taşırsın. Sevdiğin koku, yemek ve eşyalar seni kökler; taşınmak ya da düzen değişimi zorlayabilir.",
+   "ikizler": "Evinde konuşma, kitap ve gidip gelen insanlar olabilir. Birden fazla yeri yuva sayman mümkündür, zihninin dinleneceği sessiz bir an da ayırman gerekir.",
+   "yengec": "Aile ve aidiyet hayatının merkezine yakın durur. Besleyici bir ev ortamı kurarsın; geçmişe bağlılığın hem güç hem de ağırlık olabilir.",
+   "aslan": "Evinle gurur duymak, orada misafir ağırlamak istersin. Ailede güçlü karakterler ya da takdir ihtiyacı hissedilmiş olabilir; yuvanda sıcaklık ararsın. Bunu kendi evinde bilinçle büyütebilirsin.",
+   "basak": "Düzenli, temiz ve işleyen bir ev seni rahatlatır. Çocukluktan gelen eleştirel bir ses varsa, evde her şeyin kusursuz olmasını beklememek iyi gelir.",
+   "terazi": "Güzel ve huzurlu bir ev ortamı ararsın. Ailede uyum korunsun diye susmuş olabilirsin; kendi yuvanda açık ama nazik konuşmak rahatlatır.",
+   "akrep": "Özel hayatını sıkı korursun, ailede yoğun duygular ya da konuşulmayan konular bulunabilir. Güvendiğin bir sığınak yaratmak seni yeniler. Eski bir meseleyi konuşmak havayı temizleyebilir.",
+   "yay": "Yuva hissi özgürlükle birlikte gelir. Uzakta yaşamak, farklı kültürlere açık bir ev ya da sık yer değiştirmek sana yabancı olmayabilir.",
+   "oglak": "Ailede sorumluluk ve ciddiyet öne çıkmış olabilir. Zamanla sağlam bir düzen kurarsın; evin yalnızca görev değil dinlenme yeri de olmasına izin ver.",
+   "kova": "Alışılmadık bir aile düzeni ya da kendini biraz farklı hissetmek söz konusu olabilir. Evinde herkesin kendi alanı olsun, arkadaşlar rahatça uğrasın istersin.",
+   "balik": "Sığınak gibi, yumuşak ve sakin bir ev hayal edersin. Aile duygularını yoğun hissedersin; kime ait yükü taşıdığını ayırmak seni hafifletir."
+  },
+  "5": {
+   "koc": "Aşkta ve hobilerde heyecanı, ilk adımı atmayı seversin. Kovalamaca bitince ilgin düşebilir; yeni hedefler oyunu canlı tutar. Spor ve yarışmalı oyunlar da neşelendirir.",
+   "boga": "Keyfi yavaş ve duyularla yaşarsın: yemek, müzik, el emeği. Flörtte sadakat ve dokunma önemlidir, sahiplenme ise dikkat isteyebilir. Bahçe ya da mutfak iyi bir oyun alanıdır.",
+   "ikizler": "Espri, sohbet ve zeka seni cezbeder. Hobilerin çeşitlenebilir; romantizmde merak bitince sıkılmamak için birlikte yeni şeyler öğrenmek iyi gelir. Yazı, taklit ya da kelime oyunları eğlendirir.",
+   "yengec": "Aşkı şefkatle ve sahiplenerek yaşarsın. Yaratıcılığın duygularından beslenir; çocuklarla ya da bakım isteyen uğraşlarla sıcak bağ kurabilirsin. Anı biriktirmek senin için başlı başına keyiftir.",
+   "aslan": "Büyük jestler, oyun ve sahne sana neşe verir. Aşkta özel hissetmek istersin; gönlün cömert, gururun ise hassas olabilir. Yeteneğini gizlemezsen neşen hızla büyür.",
+   "basak": "Keyfi işe yarar uğraşlarda, ince el işlerinde bulabilirsin. Flörtte temkinlisin; kusur aramayı bırakınca eğlenmek çok daha kolaylaşır. Küçük bir ilerleme bile seni sevindirir.",
+   "terazi": "Romantizm, sanat ve zarif buluşmalar seni çeker. İlişkide uyum ararsın, sırf huzur bozulmasın diye kendi zevkinden vazgeçme. Birlikte yapılan uğraşlar tek başına olanlardan tatlı gelebilir.",
+   "akrep": "Aşkı ya derin yaşar ya da uzak durursun. Yaratırken de yoğunsun; tutku güç verir, kıskançlık ise oyunun tadını kaçırabilir. Bir hobiye gömülünce saatleri unutabilirsin.",
+   "yay": "Macera, spor, gezi ve gülmek sana iyi gelir. Aşkta özgürlük ve ortak keşif istersin, erken söz vermekten kaçınman olası. Yeni bir yer görmek aşkı da canlandırır.",
+   "oglak": "Flörtte ağır ve ciddi ilerleyebilirsin. Hobilerini bile hedefe bağlama eğilimin var; sonuçsuz, sırf eğlence olsun diye bir şey yapmayı dene.",
+   "kova": "Arkadaşlıktan doğan, kuralları kendinize ait aşklar seni çekebilir. Yaratıcılığın deneyseldir, kalıba sokulmak hevesini söndürür. Ekiple üretmek ya da teknolojiyle oynamak ilham verir.",
+   "balik": "Romantik ve hayalci seversin, müzik ya da görsel sanatlar ilham verebilir. Karşındakini idealleştirmeden tanımaya zaman tanımak seni korur. Hayal kurmaya vakit ayırmak üretimini besler."
+  },
+  "6": {
+   "koc": "Günlük işleri hızlı bitirmek istersin ve tempo seni diri tutar. Rutin tekdüzeleşince patlayabilirsin; hareketli molalar iyi bir çare olur. Sıraya sokulmuş kısa hedefler işine yarar.",
+   "boga": "Yavaş ama aksamayan bir düzen kurarsın. Alıştığın saatler ve keyifli molalar verimini artırır, değişen programa ise geç ısınırsın. Sofrada acele etmemek sana iyi gelir.",
+   "ikizler": "Gününde çeşitlilik ararsın: telefonlar, yazışmalar, kısa işler. Listeyle çalışmak dağılmanı azaltır; zihni susturan aralar da alışkanlık olabilir. Ekran arası vermek odağını tazeler.",
+   "yengec": "Çalışma ortamının duygusu verimini belirler. İş arkadaşlarına aile gibi bakabilirsin, ruh halin yeme ve uyku düzenine yansıyabilir. Evden ya da sıcak bir köşeden çalışmak hoşuna gidebilir.",
+   "aslan": "Günlük işe kendi imzanı koymak istersin. Takdir edildiğinde çok üretirsin; sıradan görevlerde bile küçük bir yaratıcılık payı ararsın. Güne hevesle başlamak için sevdiğin bir şey ekle.",
+   "basak": "Planlamak, ayıklamak ve düzeltmek sana doğal gelir. İyi alışkanlıklar kurarsın; her şeyi kendin yapmaya çalışmak yorabilir. Yeterince iyi demeyi de alışkanlık edinebilirsin.",
+   "terazi": "Kibar ekip arkadaşlığı ve hoş bir çalışma alanı seni motive eder. İş yükünü paylaşırken hayır demeyi de rutinine katman gerekebilir.",
+   "akrep": "Bir işe girince sonuna kadar kazırsın. Yalnız ve kesintisiz çalışmak verimli olabilir; gerginliği içinde biriktirmemek için düzenli bir boşaltma yolu bul.",
+   "yay": "Esnek, öğrenme payı olan bir günlük düzen istersin. Fazla kural boğar; büyük hevesle aldığın görevlerin sayısına dikkat etmek iyi olur.",
+   "oglak": "Disiplinli ve sorumlu bir çalışma tarzın olabilir. İş arkadaşların sana güvenir; dinlenmeyi de takvime yazmazsan hep sona kalabilir. Sabit uyku saati bile verimine yansıyabilir.",
+   "kova": "Kendi yöntemin ve saatlerin olsun istersin. Teknolojiyle rutini kolaylaştırırsın; katı düzen yerine denemelerle oturan alışkanlıklar sana uyar. Ekipte farklı bir çözüm öneren sen olursun.",
+   "balik": "Ritmin ilhama göre değişebilir. Müzik ve sakinlik işini kolaylaştırır; basit, küçük bir günlük çerçeve dağılmanı önler. Bir evcil hayvan ya da bitki güne düzen katabilir."
+  },
+  "7": {
+   "koc": "Cesur, bağımsız ve kendi fikri olan insanlara çekilebilirsin. İlişkide kıvılcım da sürtüşme de olabilir; tartışmayı yarışa çevirmemek önemlidir. Birlikte hareket etmek aranızı tazeler.",
+   "boga": "Sadık, sakin ve ayağı yere basan bir bağ ararsın. İlişkide güven yavaş kurulur, sonrasında alışkanlık ile sahiplenme arasındaki çizgiye bakmak gerekir.",
+   "ikizler": "Konuşabildiğin, güldüğün, merakını canlı tutan insanlar seni çeker. Sohbet kesilirse bağ zayıflar; duyguları da konu etmek derinlik katar. Ortak işlerde fikir alışverişi ararsın.",
+   "yengec": "Şefkatli, aileye değer veren ve duygusunu gösteren birini arayabilirsin. Bakım vermek güzel, ama rollerin tek yönlü kalmamasını gözet. Birlikte kurulan küçük gelenekler bağı güçlendirir.",
+   "aslan": "Sıcak, kendine güvenen ve seni gururlandıran insanlar ilgini çeker. İki tarafın da parlamasına yer açılınca ilişki çok canlı olur. Sadakat ve açık takdir senin için değerlidir.",
+   "basak": "Düşünceli, çalışkan ve güvenilir ortaklar sana iyi gelir. Sevgiyi yardımla gösterirsiniz; eleştiri dozu ise konuşulması gereken bir konu olabilir. Teşekkür etmeyi unutmamak havayı yumuşatır.",
+   "terazi": "Nezaket, eşitlik ve ortak zevk beklersin. İlişki senin için önemlidir; çatışmadan kaçarken biriken kırgınlıkları erteleme. Ortaklıkta her iki tarafın payını konuşmak iyi gelir.",
+   "akrep": "Ya derin ve sadık bir bağ ya hiç, diyebilirsin. Dürüstlük olmazsa olmazındır; güç çekişmesine ve kuşkuya karşı açık konuşmak korur.",
+   "yay": "Ufkunu açan, neşeli ve özgürlüğüne saygılı birine yönelebilirsin. Birlikte keşfetmek bağı besler, verilen sözlerin netliği de güveni artırır. Aynı şeylere gülebilmek sana çok şey anlatır.",
+   "oglak": "Ciddi, olgun ve sorumluluk alan insanlar güven verir. Bağ zamanla güçlenir; ilişkiyi yalnız görev listesine dönüştürmemeye dikkat edin. Arada plansız bir gün geçirmek iyi olur.",
+   "kova": "Önce arkadaş olabileceğin, farklı düşünen kişiler seni çeker. Nefes alanı olan ilişkiler sana uyar, mesafe ise soğukluk gibi okunabilir. Yakınlığını sözle göstermen dengeyi sağlar.",
+   "balik": "Anlayışlı, duyarlı ve hayal paylaşabileceğin birini ararsın. Kurtarıcı olmaya kaymadan, karşındakini olduğu gibi görmek ilişkiyi sağlamlaştırır. Sözlerle davranışlar uyuşuyor mu diye bakmak faydalıdır."
+  },
+  "8": {
+   "koc": "Krizde hızlı davranır, sorunun üstüne gidersin. Ortak para ya da yakınlık konularında kontrolü hemen almak isteyebilirsin; birlikte karar vermek gerilimi azaltır.",
+   "boga": "Değişime yavaş uyum sağlarsın ve paylaşılan kaynaklarda güvence ararsın. Yakınlık dokunmayla ve süreklilikle derinleşir, bırakmak ise zor gelebilir. Güvendiğin birine adım adım açılman kolaylaşır.",
+   "ikizler": "Zor duyguları konuşarak ve araştırarak çözmeye çalışırsın. Sırlara meraklısın; her şeyi akılla açıklamak yerine hissetmeye de yer aç. Ortak hesapları konuşmaktan kaçmaman işini kolaylaştırır.",
+   "yengec": "Yakınlık senin için duygusal sığınaktır. Kayıp ve değişimlerde geçmişe tutunabilirsin; güvendiğin birine ağlayabilmek seni yeniler. Ortak paralarda hislerle rakamları ayırmak yardımcı olur.",
+   "aslan": "Zor dönemlerden gururunla ve yaratıcılığınla çıkabilirsin. Paylaşımda cömertsin, birine muhtaç görünmek ise zorlayabilir. Yakınlıkta sadakat görmek isteyebilirsin. Yardım kabul etmek gücünü azaltmaz.",
+   "basak": "Krizi parçalara ayırıp çözmeye yatkınsın. Ortak hesaplarda titizsin; duygusal yakınlıkta kusursuzluk aramayı bırakmak rahatlatır. Güvendiğine dağınık halini de gösterebilmek yakınlığı büyütür.",
+   "terazi": "Güven, adil paylaşım ve karşılıklılık üzerinden kurulur. Değişim anlarında yanında biri olsun istersin; hoşnutsuzluğunu saklamadan söylemeyi dene. Ortak para konularında eşitlik senin için önemlidir.",
+   "akrep": "Derinliğe ve dönüşüme doğal bir yakınlığın var. Güçlü sezersin, zor şeylerden yenilenerek çıkabilirsin; kontrolü bırakmak asıl ders olabilir. Güvenini kıran birini affetmek zaman alabilir.",
+   "yay": "Zorlukları anlam arayarak ve umutla aşarsın. Paylaşılan paralarda iyimser davranabilirsin, koşulları baştan netleştirmek işini kolaylaştırır. Sarsıcı bir dönem bakışını genişleten bir ders bırakabilir.",
+   "oglak": "Duygusal açılma sende zaman alır. Borç ve ortak yükümlülükleri ciddiye alırsın; her ağırlığı tek başına taşımak zorunda değilsin. Güven oluştuğunda ise çok sağlam bir sırdaş olursun.",
+   "kova": "Yoğun olayları biraz geriden izleyerek anlarsın. Yakınlıkta özgürlük ararsın; ani kopuşlar yerine ihtiyacını anlatmak bağı korur. Ortak parada alışılmadık ama adil düzenler kurabilirsin.",
+   "balik": "Başkasının duygusuyla kolay karışabilirsin. Sezgin ve şefkatin güçlüdür; ortak konularda sınır ve yazılı netlik seni korur. Sanat ya da sessizlik ağır duyguları işlemeni kolaylaştırır."
+  },
+  "9": {
+   "koc": "İnandığın şeyin peşinden atılır, yeni yerlere plansız gitmeyi bile göze alabilirsin. Fikrini savunurken başka doğrulara da kapı bırak. Deneyerek öğrenmek sana kitaptan yakın gelebilir.",
+   "boga": "Pratikte işe yarayan inançları benimsersin. Yolculukta konfor ve doğa ararsın; dünya görüşün yavaş değişir ama sağlam kurulur. Bir gezide yerel mutfak en güzel dersin olabilir.",
+   "ikizler": "Bir sürü düşünceyi merakla dolaşırsın. Diller, kurslar, kitaplar ufkunu açar; tek bir cevaba bağlanmak yerine sorularla büyürsün. Kısa programlar uzun olanlardan daha çekici gelebilir.",
+   "yengec": "Anlamı köklerinde, geleneklerde ya da duygusal bağlarda arayabilirsin. Uzakta bile yuva hissi veren yerlere ısınırsın. Ailenin anlattığı hikayeler bakışında uzun süre yaşar.",
+   "aslan": "İnançlarını coşkuyla anlatır, öğretirken parlayabilirsin. Gezilerde görkemli ve canlı deneyimler seni çeker; haklı çıkma isteğini yumuşat. Gurur duyacağın bir diploma ya da ustalık hedefleyebilirsin.",
+   "basak": "Büyük fikirleri kanıt ve uygulamayla sınarsın. Uzmanlaşmaya yönelik eğitim sana uyar, mükemmel planı beklemek yolculuğu geciktirebilir. Seyahatte iyi hazırlanmak keyfini artırır.",
+   "terazi": "Adalet, sanat ve karşılıklı anlayış dünya görüşünü şekillendirir. Farklı kültürlerden insanlarla kurulan bağlar sana yeni pencereler açabilir. Yanında bir yol arkadaşı olması öğrenmeyi güzelleştirir.",
+   "akrep": "İnanacaksan derinine inersin, hazır cevaplar yetmez. Seni sarsan bir okuma ya da yolculuk bakışını kökten değiştirebilir. Psikoloji ya da gizemli konular ilgini çekebilir.",
+   "yay": "Keşif, felsefe ve uzak yerler doğal alanındır. Umudun geniştir; kendi hakikatini tek doğru gibi sunmamaya özen göster. Yabancı bir ülkede kendini şaşırtıcı ölçüde rahat hissedebilirsin.",
+   "oglak": "Ciddi ve yapılandırılmış öğrenmeye değer verirsin. İnançların deneyimle olgunlaşır; yolculukların amaçlı ve planlı olma eğiliminde. Bir belgeyi ya da uzmanlığı sabırla tamamlamaya yatkınsın.",
+   "kova": "Alışılmış öğretileri sorgular, kendi anlayışını kurarsın. İnsanlık, bilim ya da toplum üzerine fikirler seni heyecanlandırabilir. Çevrim içi toplulukların içinde de yeni ufuklar bulabilirsin.",
+   "balik": "Sezgisel ve manevi bir arayışın olabilir. Sanat, deniz kıyısı ya da sessiz mekanlar ilham verir; duyduğun her şeyi süzgeçsiz kabul etme."
+  },
+  "10": {
+   "koc": "Hedeflerine öncü ve rekabetçi biçimde yürürsün. Emir almaktan çok inisiyatif kullandığın konumlar seni mutlu edebilir; sabır kariyerde fark yaratır. Kendi işini kurma fikri de cazip gelebilir.",
+   "boga": "Yavaş ve kalıcı bir yükseliş sana uyar. İtibarını güvenilirlikle kurarsın, rahat bir yerde fazla kalıp fırsatı kaçırmamaya bak. Güzellik, yemek, doğa ya da finans ilgini çekebilir.",
+   "ikizler": "Meslekte çeşitlilik ve iletişim ararsın. Birden fazla iş kolu ya da yön değişikliği olası; bunları birleştiren bir konu bulmak güç verir.",
+   "yengec": "Mesleğinde insanlara iyi gelmek, aidiyet yaratmak istersin. İş ile özel duygular karışabilir; dinlenme sınırını korumak önemli. Ekibini kollayan yönetici olman olası.",
+   "aslan": "Görülen, takdir edilen ve yön veren bir konum arzulayabilirsin. Ekibine alan açtıkça liderliğin daha çok sevilir. Yaptığın işle anılmak seni kamçılar.",
+   "basak": "Ustalık ve işini doğru yapmak itibarının temelidir. Yardımcı rolde kalmaya razı olmak yerine emeğini görünür kılman gerekebilir. Sağlam yöntemlerin zamanla referansın olur.",
+   "terazi": "İş hayatında ilişkiler, ortaklıklar ve zarafet öne çıkar. Diplomasin kapı açar; kararı başkalarına bırakmadan kendi yönünü seç. Hukuk, tasarım ya da insan ilişkileri sana yakın gelebilir.",
+   "akrep": "Hedefine sessiz ama çok kararlı ilerlersin. Etki alanı ve uzmanlık istersin; güç oyunlarına girmeden güven kazanmak uzun ömürlüdür. Kriz anlarında aranan kişi olabilirsin.",
+   "yay": "Anlamlı ve ufku geniş bir kariyer ararsın. Fırsatlara açık olman şans getirir, hepsine evet demek odağı zayıflatır. Öğretmek ve yol göstermek de tatmin verebilir.",
+   "oglak": "Uzun vadeli planla zirveye tırmanma isteğin olabilir. Sorumluluk sana yakışır; başarıyı tek değer ölçüsü yapmamaya dikkat et. Otorite konumu yıllar içinde kendiliğinden gelebilir.",
+   "kova": "Sıradan kariyer yolları sana dar gelebilir. Yenilik, ekip çalışması ve toplumsal amaç içeren konumlarda özgünlüğün değer görür. Özgür çalışma biçimi motivasyonunu belirgin artırır.",
+   "balik": "Yönünü sezgi ve ideallerle seçersin. Yaratıcı ya da şefkat isteyen alanlar uyabilir; somut ara hedefler hayalin kaybolmasını önler. Görünmeyen emeğini anlatmayı da öğrenmen iyi olur."
+  },
+  "11": {
+   "koc": "Arkadaş grubunda planı başlatan sen olabilirsin. Hareketli, cesur insanlarla iyi anlaşırsın; yeni hayaller eskileri hızla itebilir. Rekabet dostluğun içine sızarsa konuşmak gerekir.",
+   "boga": "Az ama uzun soluklu dostluklar kurarsın. Birlikte yemek, doğa ve güven seni bağlar; hayallerine sabırla yürürsün. Eski bir dost senin için ayrı bir hazinedir.",
+   "ikizler": "Geniş, renkli ve konuşkan bir çevren olabilir. Farklı gruplar arasında köprü kurarsın; herkese yetişirken yakın dostunu ihmal etme. Grup sohbetleri yeni fikirlerin kaynağı olabilir.",
+   "yengec": "Arkadaşlarını ailen gibi sahiplenirsin. Küçük ve güvenli gruplar sana iyi gelir, davet edilmemek ise beklenenden çok incitebilir. Dileklerin çoğunlukla yuva ve güven etrafında döner.",
+   "aslan": "Toplulukta neşe ve liderlik getirirsin. Sadık dostlar ararsın; ilgi dengesini gözetmek grubun uyumunu korur. Büyük hayallerini yüksek sesle söylemek sana destek çeker.",
+   "basak": "Dostluğunu yardım ederek ve işleri organize ederek gösterirsin. Faydalı bir amaç için toplanan gruplar sana uyar, herkesi düzeltmeye gerek yok.",
+   "terazi": "Uyumlu, kültürlü ve nazik insanlarla vakit geçirmeyi seversin. Grupta arabulucu olursun; taraf tutman gereken anlarda net ol. Sanat ya da adalet etrafında buluşmalar hoşuna gider.",
+   "akrep": "Arkadaşlarını özenle seçer, sırlarını korursun. Yüzeysel kalabalık yorar; gerçek bir ortak amaç seni çok güçlü bağlar. Gelecek planlarını olgunlaşana kadar kendine saklayabilirsin.",
+   "yay": "Farklı kültürlerden ve geniş görüşlü dostlar seni besler. Spontane planlar kurarsın, verdiğin sözleri hatırlamak güveni artırır. Ortak bir gezi arkadaşlığı hızla derinleştirebilir.",
+   "oglak": "Arkadaşlıkta güvenilirlik ararsın; yaşça büyük ya da deneyimli dostların olabilir. Hayallerini hedefe çevirme konusunda güçlüsün. Kalabalık eğlenceden çok anlamlı bir ekip sana iyi gelir.",
+   "kova": "Topluluklar, ortak idealler ve ilginç insanlar sana canlılık verir. Herkesle dostsun; birine özel yakınlık göstermeyi unutma. Toplumsal bir davada omuz omuza durmak bağ yaratır.",
+   "balik": "Dostlarının derdini içten dinler, ortak hayaller kurarsın. Senden hep alan kişileri fark etmek enerjini korur. Yaratıcı ya da yardım amaçlı gruplar seni çekebilir."
+  },
+  "12": {
+   "koc": "Öfken ve isteklerin bazen içerde birikebilir, sen de fark etmeden. Tek başına yapılan hareketli bir uğraş, örneğin yürüyüş, iç sesini duymanı kolaylaştırır.",
+   "boga": "Sessizlikte doğa, koku ve dokunsal uğraşlarla toparlanırsın. Güvence kaygısı perde arkasında çalışabilir; onu adlandırmak hafifletir. Acele etmeden dinlenmek sana özellikle yarar.",
+   "ikizler": "Kafanın içindeki konuşma kolay susmayabilir. Yazmak ya da not tutmak, dönüp duran düşünceleri dışarı almanın iyi bir yoludur. Ekransız bir saat iç sesini berraklaştırabilir.",
+   "yengec": "Derin duygularını saklayıp yalnız kaldığında yaşayabilirsin. Kendine şefkat göstermek, başkalarına gösterdiğin kadar gereklidir. Eski anılar rüyalarında ya da sessiz anlarda dönebilir. Onları yumuşaklıkla karşıla.",
+   "aslan": "Görülme arzunu kendine bile itiraf etmekte zorlanabilirsin. Kimse izlemeden üretmek, iç neşeni geri getirir. Gizlice yaptığın iyilikler de sana derin bir sıcaklık verir.",
+   "basak": "İçinde hiç susmayan bir eleştirmen olabilir. Sade, tekrarlı işlerle zihnin dinlenir; yeterince iyi olmayı kabul etmek rahatlatır. Sessizce birine yardım etmek seni huzurlandırır.",
+   "terazi": "Çatışma korkusu ve beğenilme ihtiyacı perde arkasında kalabilir. Yalnız vakit geçirirken gerçekte ne istediğini daha net duyarsın. Sanat ve sakin bir ortam iç dengeni kurar.",
+   "akrep": "Sırların ve yoğun duyguların derinde saklı durur. Sezgin güçlüdür; güvendiğin bir ortamda konuşmak birikeni çözebilir. Yalnız kalınca gerçek niyetleri, kendininki dahil, net görebilirsin.",
+   "yay": "Zor zamanlarda görünmeyen bir umut kaynağın devreye girer. İnzivada okumak ve anlam aramak seni toparlar. Uzak bir yerde geçirilen sessiz günler iyi gelebilir.",
+   "oglak": "Yetersizlik ya da hata yapma kaygısını gizlice taşıyabilirsin. Üretmeden dinlenmeye izin vermek sana iyi bir pratik olur. Gücünün bir kısmı kimsenin görmediği sabrında saklıdır.",
+   "kova": "Farklı olma ya da dışarıda kalma hissi içeride dolaşabilir. Kendine ait zaman, özgün fikirlerin filizlendiği yerdir. Sıradışı ilgilerini kendine saklayıp orada ferahlayabilirsin.",
+   "balik": "Rüyaların, sezgilerin ve hayal gücün zengin olabilir. Düzenli yalnızlık seni besler; kaçışa dönüşüp dönüşmediğini ara sıra yokla. Sanat, dua ya da meditasyon gibi sakin pratikler yardımcı olabilir."
+  }
+ },
+ "gezegenburc": {
+  "gunes": {
+   "koc": "Güneş temel benliğini anlatır ve sende bu benlik harekete geçtikçe canlanır. Öncü olmak, kendi yolunu açmak istersin. Sabırsızlığın başkalarını geride bırakabilir; bitirmeyi öğrendikçe cesaretin daha çok iz bırakır. Yeni bir meydan okuma çoğu zaman moralini anında yükseltir.",
+   "boga": "Kendini sağlam bir şey kurarken, emeğinin sonucunu eliyle tutabilirken iyi hissedersin. Sakinliğin çevrene güven verir, keyif almayı da bilirsin. Alıştığın düzen bozulunca direnmen ise yeni fırsatları geciktirebilir. Doğayla ve ellerinle uğraşmak seni kendine getirebilir.",
+   "ikizler": "Kimliğin merak, konuşma ve öğrenmeyle beslenir. Farklı insanlardan fikir toplar, onları ustaca birbirine bağlarsın. Her konuya kapı açtığında derinleşmek güçleşebilir; seni gerçekten çeken birkaç alanı seçmek iyi gelir. Sorduğun sorular çoğu zaman seni doğru kapıya götürür.",
+   "yengec": "Özün, sevdiklerini korumak ve bir yere ait olmak etrafında şekillenir. Sezgin ve hafızan güçlüdür. Kırıldığında kabuğuna çekilebilirsin; ne istediğini açıkça söylemek, anlaşılmayı beklemekten daha kolay sonuç verir. Geçmişinden aldığın güç, zor günlerde pusulan olabilir.",
+   "aslan": "İçindeki ışığı bir şey yaratırken ve cömertçe paylaşırken hissedersin. İnsanlara moral veren, sahiplenen bir yanın vardır. Takdir gelmeyince gururun incinebilir; kendine verdiğin onay en sağlam zemindir. Başkalarının da parlamasına yer açtığında saygınlığın artar.",
+   "basak": "Kendini işe yararlığın, dikkatin ve ustalığınla ifade edersin. Başkalarının kaçırdığını görür, sessizce düzeltirsin. Aynı keskin gözü kendine çevirdiğinde yıpranabilirsin; ilerlemeyi de kusur kadar not etmeyi dene. Küçük ama düzenli katkıların zamanla büyük fark yaratır.",
+   "terazi": "Benliğin ilişkiler, adalet ve güzellik üzerinden açılır. İki tarafı da duyabilmen seni iyi bir uzlaştırıcı yapar. Onay ararken kendi sesin kısılabilir; küçük konularda net tercih belirtmek güçlendirir. Ortak işlerde en iyi yanın kendiliğinden ortaya çıkar.",
+   "akrep": "Yarım yamalak yaşamayı sevmeyen bir özün var. Gerçeği arar, zorluklardan değişerek çıkabilirsin. Güvensizlik hissettiğinde kontrolü sıkabilirsin; herkesi sınamak yerine yavaş yavaş güvenmek yük azaltır. Yalnız geçirilen zaman sana gücünü geri kazandırır.",
+   "yay": "Seni canlı tutan şey anlam, keşif ve özgürlüktür. İyimserliğinle yanındakileri de yola çıkarırsın. Büyük düşünürken ayrıntılar ve sözler gözden kaçabilir; hevesini bir takvimle desteklemek işe yarar. Öğretmek ya da gezmek seni özellikle canlandırabilir.",
+   "oglak": "Kendini sorumluluk aldıkça ve zor bir hedefi adım adım başardıkça bulursun. Dayanıklısın, sözün ağırlığını bilirsin. Sürekli güçlü görünmeye çalışmak yalnızlaştırabilir; yardım istemek planı bozmaz. Yıllar ilerledikçe kendine daha çok güvenmen beklenebilir.",
+   "kova": "Özün bağımsız düşünmek ve daha adil bir gelecek hayal etmekle ilgilidir. Kalabalığa uymadan dostça durabilirsin. Fikirlerine sığınıp duygudan uzaklaşman olasıdır; yakınlarına hislerini de anlat. Bir topluluğa somut katkı vermek sana anlam katar.",
+   "balik": "Benliğin hayal gücü, şefkat ve sezgiyle akar. İnsanları yargılamadan anlayabilirsin, sanat sana dil verebilir. Başkalarının beklentileri içinde erimemek için neyin sana ait olduğunu ara sıra sorman gerekir. Sezgine güvenmek çoğu kez doğru yönü gösterir."
+  },
+  "ay": {
+   "koc": "Ay duygularını ve ne ile rahatladığını gösterir. Sen hislerini hemen ve sıcağı sıcağına yaşarsın; öfke de neşe de çabuk yükselip geçebilir. Hareket etmek ve kendi kararını verebilmek seni güvende hissettirir.",
+   "boga": "Duygusal olarak sakinlik, süreklilik ve bedensel rahatlık ararsın. İyi bir yemek, tanıdık bir köşe seni yatıştırır. Kolay sarsılmazsın, fakat kırgınlığı ya da bir alışkanlığı bırakmak uzun sürebilir. Ani değişiklikler öncesinde haber almak sana iyi gelir.",
+   "ikizler": "Hissettiğini konuşarak ya da yazarak anlarsın. Sohbet ve yeni bilgi moralini toparlar. Duyguyu çözümlerken asıl hissi atlayabilir, sinirlendiğinde zihninin hızına kapılabilirsin; bedeni sakinleştirmek yardımcı olur. Can sıkıntısı da senin için başlı başına bir strestir.",
+   "yengec": "Duyguların derin, koruyucu ve dalgalıdır. Sevdiklerinin ihtiyacını sormadan sezersin. Güven bulduğunda çok sıcaksın; incindiğinde geçmişi yeniden yaşayabilirsin. Ev hissi veren şeyler seni onarır. Sana bakım verilmesine izin vermek de yakınlık yaratır.",
+   "aslan": "İçten içe sevildiğini ve önemli olduğunu duymak istersin. Duygunu cömert, canlı ve biraz dramatik gösterebilirsin. Yaratıcı bir uğraş ve oyun keyfini geri getirir; görmezden gelinmek ise sessizce acıtır. Güvendiğin birinden duyacağın içten bir söz seni toparlar.",
+   "basak": "Kaygını bir şeyleri düzene sokarak yatıştırırsın. İlgini yardım ederek gösterir, duygunu önce mantıkla tartarsın. Her şey yolunda olmadan rahatlayamamak yorabilir; kusurlu bir günde de dinlenmeyi hak edersin. Günlük küçük ritüeller zihnini belirgin biçimde sakinleştirebilir.",
+   "terazi": "Huzur, nezaket ve paylaşılan bir sohbet sana güven verir. Gerilimli ortam içini hızla yorar. Dengeyi korumak için kendi kızgınlığını bastırabilirsin; adil olmanın içine sen de dahilsin. Güzel bir ortam ve müzik de ruhunu yumuşatır.",
+   "akrep": "Yoğun ve sezgisel hisseder, çoğunu içinde tutarsın. Bağlandığında tamamen bağlanırsın. İhanet korkusu kuşkuya dönebilir; güvendiğin biriyle açık konuşmak ve yalnız kalıp süzmek sana iyi gelir. Zamanla duygularının yoğunluğu sana büyük bir dayanıklılık verir.",
+   "yay": "Duygusal olarak ferahlık, hareket ve umut istersin. Kahkaha ve yeni bir plan moralini yükseltir. Ağır hisler gelince uzaklaşmak ya da şakaya vurmak kolayındır; biraz kalıp dinlemek derinlik katar. Açık hava ve uzun yürüyüşler de iyi bir ilaçtır.",
+   "oglak": "Duygularını ölçülü tutar, önce ne yapılması gerektiğine bakarsın. Krizde dayanak olursun. İhtiyaç duymayı zayıflık saymak seni yalnız bırakabilir; yumuşak bir ilgiyi kabul etmek de beceridir. Güven duyduğunda ise sabit ve sadık bir sıcaklık gösterirsin.",
+   "kova": "Hislerine biraz uzaktan bakarak sakinleşirsin. Özgür alanın ve arkadaşların sana nefes aldırır. Yoğun duygusal talepler bunaltabilir; geri çekilirken bunu söylemek, karşındakinin reddedildiğini sanmasını önler. Bir ortak amaç için çalışmak içini ısıtabilir.",
+   "balik": "Ortamın duygusunu içine çeker, kolay etkilenirsin. Müzik, su ve sessizlik seni yumuşakça toparlar. Hangi hissin sana ait olduğunu ayırmak zorlaşabilir; nazik sınırlar şefkatini tükenmekten korur. Kendine ait sakin bir saat büyük fark yaratır."
+  },
+  "merkur": {
+   "koc": "Merkür düşünme ve konuşma biçimindir. Aklın hızlı karar verir, sözü dolandırmazsın ve tartışmada canlanırsın. Cümlesini bitirmeden karşındakinin sözünü kesebilirsin; kısa bir duraklama fikrini daha etkili kılar. Acil karar gereken anlarda bu çeviklik çok işine yarar.",
+   "boga": "Adım adım düşünür, somut örnekle öğrenirsin. Söylediğin şey tartılmış olur ve güven verir. Bir kanaate vardığında yeni bilgiye kapanman mümkündür; arada bir varsayımını yoklamak faydalıdır. Sesin ve sakin anlatımın karşındakini de yatıştırabilir.",
+   "ikizler": "Zihnin çevik, sözcüklerle arası çok iyidir. Espri yapar, hızla bağlantı kurar, aynı anda birkaç sohbeti yürütebilirsin. Yüzeyde dolaşma riski vardır; not alıp bir konuyu sonuna götürmek kazandırır. Öğrendiğini birine anlatmak bilgiyi sende kalıcı kılar.",
+   "yengec": "Bilgiyi duygusuyla birlikte hatırlarsın ve karşındakinin tonuna çok duyarlısın. Anlatırken kişisel örnekler kullanırsın. Eleştiriyi şahsına alabilirsin; neyin fikir, neyin his olduğunu ayırmak rahatlatır. Güvenli bir ortamda çok güzel bir anlatıcı olursun.",
+   "aslan": "Fikirlerini güvenle, hikaye anlatır gibi sunarsın. Ezber yerine seni heyecanlandıran konuyu çok iyi öğrenirsin. Sözünden dönmek gurur meselesi olabilir; yanılabildiğini söylemek inandırıcılığını artırır. Sunum, öğretme ya da sahne konuşması sana yakışabilir.",
+   "basak": "Analiz etmek, ayıklamak ve açık anlatmak güçlü yanındır. Ayrıntılardaki hatayı hemen yakalarsın. Zihnin kaygılı bir denetime dönebilir ya da ağaçlara bakıp ormanı kaçırabilirsin; büyük amacı hatırla. Liste ve şema kullanmak düşüncelerini rahatlatır.",
+   "terazi": "Tartarak düşünür, sözünü nazikçe seçersin. Karşı görüşü de adilce aktarabilirsin. Her seçeneğin haklı yanını görünce karar uzayabilir; kendine bir süre sınırı koymak işini kolaylaştırır. Arabuluculuk gereken yerde sözün gerçekten değer kazanır.",
+   "akrep": "Araştırmacı ve sezgili bir aklın var; söylenmeyeni fark edersin. Az ama etkili konuşabilirsin. Kuşku delil gibi görünebilir ya da sözün keskinleşebilir; önce sormak, sonra hüküm vermek iyidir. Sır saklaman, insanların sana açılmasını kolaylaştırır.",
+   "yay": "Büyük fikirlerle, anlam ve bağlantı arayarak düşünürsün. Coşkulu ve açık sözlü anlatırsın. Genellemeye kaçıp küçük bilgileri atlayabilirsin; kaynağı kontrol etmek iyimser sezgini sağlamlaştırır. Yabancı diller ve uzak konular merakını özellikle besler.",
+   "oglak": "Düşüncen düzenli, gerçekçi ve amaca dönüktür. Az sözle net anlatır, planı adım adım kurarsın. Riskleri fazla saymak hevesini kısabilir; olabilecek iyi sonucu da hesaba katmayı dene. Kuru mizahın ise beklenmedik anlarda ortaya çıkar.",
+   "kova": "Alışılmadık açılardan bakar, sistemleri ve gelecekteki olasılıkları düşünürsün. Tartışmada serinkanlısın. Kendi mantığına fazla güvenmek seni inatçı yapabilir; duygudan gelen itirazlar da değerli bir veri sayılır. Sıkıştığında herkesin kaçırdığı bir çözüm bulabilirsin.",
+   "balik": "İmgelerle ve sezgiyle düşünür, atmosferi okursun. Şiirsel ya da dolaylı anlatman olasıdır. Tarih, rakam ve söz verilen işler bulanabilir; yazılı bir düzen hayal gücünü desteksiz bırakmaz. Görsel notlar ya da çizimler hatırlamanı kolaylaştırabilir."
+  },
+  "venus": {
+   "koc": "Venüs sevme biçimini ve neyi güzel bulduğunu anlatır. Sen heyecan, açıklık ve ilk adım seversin; hoşlandığını saklamayabilirsin. İlgin çabuk parlayıp sönebilir, birlikte yeni şeyler denemek bağı diri tutar. Karşındakinin de canlı ve bağımsız olması ilgini artırır.",
+   "boga": "Sevgiyi sadakat, dokunma, güzel bir sofra ve istikrarla gösterirsin. Zevkin doğal ve kalitelidir. Sevdiğini sahiplenmek ya da sırf alışkanlık diye kalmak gibi eğilimleri fark etmek gerekebilir. Güven oluştukça son derece sabırlı bir eş ruh olursun.",
+   "ikizler": "Sohbeti, şakayı ve zeki mesajları romantik bulursun. İlişkide hafiflik ve çeşitlilik istersin. Flörtle ciddiyet arasındaki çizgi karışabilir; ne istediğini açık söylemek yanlış anlaşılmayı önler. Birlikte öğrenilen bir şey aranızdaki çekimi tazeler.",
+   "yengec": "Sevdiğine bakar, küçük özel günleri hatırlar, güven ararsın. Ev sıcaklığı seni çeker. Karşılık görmediğinde sessizce küsebilirsin; ihtiyacını ima etmek yerine dile getirmek yakınlığı kolaylaştırır. Güvendiğin yerde şefkatin neredeyse sınırsız görünebilir.",
+   "aslan": "Cömert, sadık ve gösterişli seversin; iltifat ve özel jestler senin için değerlidir. Sevdiğinle gurur duymak istersin. Sürekli ilgi beklemek yorabilir, karşındakinin daha sade dilini de okumayı öğren. Sıcaklığın, sevdiğin insanın kendini değerli hissetmesini sağlar.",
+   "basak": "Sevgini işleri kolaylaştırarak ve ayrıntıyı hatırlayarak gösterirsin. Sade ama özenli olan hoşuna gider. Kendini yeterince çekici bulmamak ya da karşındakini düzeltmek bağın tadını azaltabilir. Güven geldikçe çok düşünceli ve tutarlı bir sevgi sunarsın.",
+   "terazi": "Zarafet, karşılıklılık ve güzel vakit senin sevgi dilindir. İnsanları rahat ettirmeyi bilirsin. Huzur uğruna rahatsızlığını yutarsan uzaklık birikebilir; nazik dürüstlük ilişkiye denge getirir. Sanat, tasarım ve güzel mekanlar da içini açar.",
+   "akrep": "Sevdiğinde derin, tutkulu ve seçicisin; yarım ilgi sana yetmez. Sadakat ve sır paylaşımı bağlar. Kıskançlık ya da sınama isteği belirdiğinde bunu konuşmak, oyun kurmaktan daha güvenlidir. Güven kurulunca olağanüstü koruyucu bir bağlılık gösterirsin.",
+   "yay": "Birlikte gülmek, gezmek ve öğrenmek kalbini açar. Sevgide dürüstlük ve serbestlik istersin. Kısıtlandığını düşününce uzaklaşabilirsin; özgürlük ile düzenli ilgi birlikte yürüyebilir. Sıkıcılaşan bir rutine küçük bir macera eklemek iyi gelir.",
+   "oglak": "Duygunu yavaş ama kalıcı verirsin. Sözünü tutmak ve geleceği birlikte planlamak sana romantik gelir. Mesafeli görünmen mümkündür; sevgini ara sıra sözle de söylemek karşındakini rahatlatır. Zaman geçtikçe sevgin daha da derinleşme eğilimindedir.",
+   "kova": "Arkadaşlık temelli, eşit ve kalıba uymayan bağlardan hoşlanırsın. Zevkin özgündür. Bağımsızlığını korurken soğuk algılanabilirsin; ne sıklıkla yakınlık istediğini baştan açıkça konuşmak iki tarafa da yararlıdır. Fikirlerine saygı duymayan birine ısınman pek kolay olmaz.",
+   "balik": "Romantik, fedakar ve hayalci seversin; müzik ve ince jestler seni eritir. Karşındakinin güzel yanını görürsün. İdealleştirme ya da kurtarma isteği gerçek ihtiyaçlarını gölgede bırakabilir. Sınır çizmek, bu güzel cömertliği uzun süre yaşatır."
+  },
+  "mars": {
+   "koc": "Mars enerjini, isteğinin peşinden gidişini ve öfkeni gösterir. Sen doğrudan harekete geçersin, rekabet seni ateşler. Kızgınlığın hızlı parlar ve söner; o arada söylenenler için kısa bir es kazandırır. Spor gibi bir çıkış kapısı bu ateşi iyi yönetir.",
+   "boga": "Enerjin yavaş ısınır ama uzun sürer. Somut bir sonuç görünce yorulmadan çalışırsın. Zor kızarsın, kızınca da geri adım atman güçleşebilir; inat ile kararlılığı ayırmak yol açar. Dokunduğun, gördüğün işler sana en çok güç verir.",
+   "ikizler": "Fikirle, konuşmayla ve aynı anda birkaç işle harekete geçersin. Mücadelen çoğunlukla sözledir. Enerjin dağıldığında yarım işler birikir, iğneleyici cümleler de çatışmayı büyütebilir. Hareketli ve değişken görevler seni çok daha verimli kılar.",
+   "yengec": "Seni en çok sevdiklerini ve güvenliğini korumak harekete geçirir. Öfkeni dolaylı gösterebilir, içine atıp sonra taşabilirsin. Kırgınlığı erken ve sade cümleyle söylemek enerjini korur. Sevdiklerin söz konusu olduğunda şaşırtıcı ölçüde cesursun.",
+   "aslan": "Gönülden inandığın işe büyük bir ateşle girersin; liderlik ve yaratıcılık motivasyonundur. Saygısızlık gördüğünde sert tepki verebilirsin. Enerjini haklı çıkmaya değil üretmeye yönlendirmek parlatır. Alkışsız kalan işlerde sabrın biraz çabuk tükenebilir.",
+   "basak": "Gücünü düzenli, ayrıntılı ve işlevsel çalışmaya verirsin. Sorunu çözmek için hemen kolları sıvarsın. Öfke eleştiri ve huysuzluk olarak sızabilir; yeterli olan noktada durmayı bilmek önemlidir. Küçük görevleri art arda bitirmek seni keyiflendirir.",
+   "terazi": "Harekete geçmeden önce uzlaşma ve adalet ararsın; haksızlık seni uyandırır. Doğrudan çatışmadan kaçınıp dolaylı direnebilirsin. Ne istediğini kibar ama açık söylemek kararsız gerilimi azaltır. Yanında bir ortak olduğunda motivasyonun belirgin artar.",
+   "akrep": "Sessiz, yoğun ve vazgeçmeyen bir iraden var. Hedefe stratejiyle gidersin. Öfken derinde bekleyebilir ve kine dönüşebilir; güçlü enerjiyi araştırmaya, spora ya da üretime aktarmak iyi gelir. Kriz anında soğukkanlılığın herkesi şaşırtabilir.",
+   "yay": "Bir ideal ya da macera seni ayağa kaldırır. Hevesle ve cesurca atılır, açıkça itiraz edersin. Fazla söz verip dağılabilir, haklılık coşkusuyla vaaz verir gibi konuşabilirsin. Açık havada hareket etmek bu enerjiye çok yakışır.",
+   "oglak": "Enerjini plana, disipline ve uzun hedefe bağlarsın. Zorluk karşısında sabırla ilerlersin. Öfkeni kontrol ederken katılaşabilirsin; kendine ve ekibine mola vermek uzun vadede verimi hiç düşürmez. Zirve uzaksa ara basamaklar belirlemek hevesini korur.",
+   "kova": "Bir fikir ya da ortak dava seni harekete geçirir. İşi alışılmadık yöntemle yapar, emredilince direnirsin. Ani kopuşlar ya da soğuk bir inat yerine gerekçeni anlatmak sonuç getirir. Ekip içinde özgür bırakıldığında en yaratıcı halin çıkar.",
+   "balik": "Enerjin ilhama ve ruh haline göre yükselip alçalır. Başkasına yardım ya da yaratıcı iş seni canlandırır. Öfkeyi kaçarak ertelemek biriktirebilir; küçük, net adımlar ve su gibi akan bir uğraş destek olur."
+  },
+  "jupiter": {
+   "koc": "Jüpiter büyüdüğün ve umut bulduğun alanı anlatır. Sende cesaret kapı açar: başlatmak, öne çıkmak, kendine güvenmek. Coşku ölçüsüz riske dönüşmesin diye ilk hevesten sonra planı bir kez daha gözden geçir.",
+   "boga": "Sabır, kalıcı değerler ve yetenekleri işlemek seni büyütür. Hayatın tadını paylaşırken cömertsin. Rahatlığı artırma isteği aşırılığa ya da yerinde saymaya kayabilir; emekle ilerlemek dengeler. Güzel bir şey üretmek ya da yetiştirmek sana bereket hissi verir.",
+   "ikizler": "Öğrenmek, yazmak ve insanlarla bağ kurmak ufkunu genişletir. Bir sohbet yeni bir yol açabilir. Bilgiyi çok toplayıp az derinleşmek olasıdır; merakını seçtiğin bir projeye bağlamayı dene. Yakın çevrendeki küçük karşılaşmalar beklenmedik kapılar açabilir.",
+   "yengec": "Şefkat verdikçe ve güvenli bir aidiyet kurdukça genişlersin. Sofrana insan toplamak sana anlam katar. Koruyuculuk fazla karışmaya ya da geçmişe tutunmaya döndüğünde nefes payı bırak. Ailen ya da seçtiğin yuva önemli bir destek kaynağı olabilir.",
+   "aslan": "Yaratıcılığını ortaya koyduğunda ve cömertçe cesaret verdiğinde büyürsün. Neşen çevrene yayılır. Büyük görünme isteği gereğinden fazlasını üstlendirebilir; sade bir katkı da değerlidir. Çocuklar, sanat ve oyun sana özellikle iyi şans hissi verir.",
+   "basak": "Umudu küçük iyileştirmelerde, ustalaşmada ve faydalı olmakta bulursun. Emek verdikçe fırsat görürsün. Ayrıntıya gömülmek büyük resmi daraltabilir; yaptıklarının neye hizmet ettiğini hatırla. Başkasının işini kolaylaştırmak çoğu zaman sana geri döner.",
+   "terazi": "İlişkiler, ortaklıklar ve adalet duygusu yeni kapılar açar. İnsanları bir araya getirmekte şanslı hissedebilirsin. Herkesi hoş tutmak için fazla söz vermek dengeyi bozabilir. Doğru ortakla tek başına ulaşamayacağın yerlere varabilirsin.",
+   "akrep": "Derine inmek, araştırmak ve krizlerden ders çıkarmak seni büyütür. Güven verdiğin yerde güçlü destek görebilirsin. Yoğunluğu her konuda artırmak yorar; kontrol yerine dönüşüme alan bırak. Sezgin, gizli kalmış bir fırsatı zamanında fark ettirebilir.",
+   "yay": "Keşif, öğrenim ve inanç alanında doğal bir bolluk duygun olabilir. İyimserliğin bulaşıcıdır. Aşırı güven ya da büyük vaatler sorun çıkarabilir; heyecanı gerçek adımlarla eşle. Yolculuklar ve öğretmenler hayatında dönüm noktası olabilir.",
+   "oglak": "Disiplin, sorumluluk ve zamana yayılan hedefler gelişimini besler. Başarını tuğla tuğla kurarsın. Fazla temkin fırsatı küçültebilir; ara sıra sonucu garanti olmayan bir şeye de evet de. Olgunlaştıkça çevrende akıl danışılan biri haline gelebilirsin.",
+   "kova": "Topluluklar, yeni fikirler ve ortak fayda ufkunu açar. Farklı insanlarla dostluk umut verir. Geleceği kurtaracak planlar kurarken yanındaki insanın bugünkü ihtiyacını gözden kaçırma. Alışılmadık bir fikrin sana yeni bir çevre kazandırabilir.",
+   "balik": "Şefkat, sanat ve maneviyat sende geniş bir alan açar. İnandıkça iyiliği görürsün. Sınırsız fedakarlık ya da aşırı iyimserlik yorabilir; yardımını ölçülü ve somut tutmak korur. Hayal gücünü paylaşmak başkalarına da ilham verir."
+  },
+  "saturn": {
+   "koc": "Satürn zorlandığın, zamanla olgunlaştığın konuyu gösterir. Cesaretini ortaya koymakta önce çekinebilir ya da sertleşebilirsin. Küçük girişimleri tamamladıkça kendine dayalı, sağlam bir inisiyatif gelişir. Spor gibi sabır isteyen uğraşlar iyi bir antrenman olabilir.",
+   "boga": "Güvence, para ve rahatlık konusunda eksik kalma kaygısı taşıyabilirsin. Bu seni çalışkan ve tedbirli yapar. Değerinin birikimden ibaret olmadığını öğrenmek, sıkıca tutma ihtiyacını gevşetir. Zamanla çok sağlam ve gerçekçi bir değer duygusu kazanırsın.",
+   "ikizler": "Kendini anlatırken yanlış anlaşılmaktan ya da yeterince bilmemekten çekinebilirsin. Düzenli okuma ve yazma zamanla sözüne ağırlık kazandırır. Her cümleyi denetlemeden konuşmaya da izin ver. Bu emek seni ileride aranan bir anlatıcıya dönüştürebilir.",
+   "yengec": "Duygusal ihtiyaçlarını göstermek zor gelebilir; aile konularında erken sorumluluk hissetmiş olman mümkündür. Kendine güvenli bir yuva kurmayı ve bakım almayı öğrenmek olgunlaştırır. Yaş aldıkça sevdiklerine güçlü bir dayanak olma ihtimalin artar.",
+   "aslan": "Görünür olmak, beğenilmek ya da serbestçe oynamak seni tedirgin edebilir. Yaratıcılığını düzenli pratikle besledikçe özgüven oturur. Kusurlu bir eseri paylaşmak iyi bir alıştırmadır. Sırf keyif için bir şey yapmak da ders sayılır.",
+   "basak": "Hata yapmama kaygısı seni titiz ve güvenilir yapar, aynı zamanda yorar. Yöntem geliştirdikçe gerçek bir ustalık doğar. Bittiğine karar verme ölçütünü baştan belirlemek yardımcı olur. Dinlenmeyi görev listene eklemek komik gelse de işe yarar.",
+   "terazi": "İlişkilerde adil olmak ve söz tutmak senin için ciddi bir konudur. Bağlanmaktan çekinebilir ya da yükü fazla üstlenebilirsin. Sınır ve beklenti konuştukça sağlam ortaklıklar kurarsın. Yıllar geçtikçe ilişkilerde bilge bir denge kurman olasıdır.",
+   "akrep": "Güvenmek, kontrolü paylaşmak ve derin duyguları açmak zaman isteyebilir. Zorluklarda dirayetin yüksektir. Her şeyi tek başına tutmak yerine seçtiğin birine yaslanmak bir güçtür. Bu süreç sana zamanla derin bir iç güç kazandırır.",
+   "yay": "İnançların, eğitimin ya da özgürlüğün sınandığını hissedebilirsin. Sorgulayarak kendi felsefeni kurarsın. Kesin cevap bulana kadar beklemek yerine deneyimle öğrenmek ufkunu yavaş ama kalıcı biçimde açar. Olgunlaştıkça başkalarına yol gösterecek bir birikim edinirsin.",
+   "oglak": "Sorumluluk duygun çok güçlüdür ve başarısızlık korkusu seni sert bir yöneticiye çevirebilir. Sabırla büyük işler kurarsın. Kendine ara vermeyi ve ilerlemeyi kutlamayı planına ekle. Emeğinin meyvesi genellikle sabrettikçe daha görünür olur.",
+   "kova": "Bir gruba ait olmak ile kendin kalmak arasında gerilim yaşayabilirsin. Zamanla fikirlerini düzenli bir yapıya dönüştürür, toplulukta güvenilen biri olursun. Katı ilkeler yerine esnek davranmayı dene. Bu konuda kazandığın denge başkalarına da örnek olabilir.",
+   "balik": "Belirsizlik, kontrolsüzlük ve sınır konuları seni zorlayabilir. Hayallerini küçük, somut adımlara döktükçe olgunlaşırsın. Herkesin derdini taşımanın görev olmadığını hatırlamak hafifletir. Düzenli bir günlük çerçeve sana güven ve yön duygusu verebilir."
+  },
+  "uranus": {
+   "koc": "Kuşağınla birlikte bireysel özgürlüğü cesurca ve ani çıkışlarla savunma eğilimi taşırsın.",
+   "boga": "Yaşıtlarınla ortak olarak para, doğa ve sahiplik anlayışını yenilemeye açık olabilirsin.",
+   "ikizler": "Senin neslin iletişim ve öğrenme biçimlerini hızla değiştirmeye yatkın bir merak paylaşır.",
+   "yengec": "Aile ve yuva kalıplarını yeniden tanımlama isteği, doğduğun dönemin insanlarında yaygın bir temadır.",
+   "aslan": "Kendini özgün biçimde ifade etme ve sahne açma arzusu, seninle aynı yıllarda doğanlarda ortaktır.",
+   "basak": "Çalışma yöntemlerini ve günlük düzeni pratik yeniliklerle değiştirme eğilimi kuşağının imzalarından sayılır.",
+   "terazi": "İlişkilerde eşitlik ve alışılmadık birliktelik biçimleri, akranlarınla paylaştığın bir arayış olabilir.",
+   "akrep": "Tabuları kurcalayıp köklü değişim isteme dürtüsünü dönemdaşlarınla birlikte taşırsın.",
+   "yay": "İnanç, eğitim ve sınır ötesi fikirlerde özgürleşme isteği senin yaş grubunda sık görülür.",
+   "oglak": "Neslin, kurumları ve kariyer kurallarını içeriden yenilemeye yatkın bir tutum paylaşır.",
+   "kova": "Teknoloji, ağlar ve toplumsal yenilik konusunda çağdaşlarınla doğal bir yakınlık duyabilirsin.",
+   "balik": "Hayal gücü ve maneviyatta kalıp kırma eğilimi, o yıllarda dünyaya gelenlerin ortak rengidir."
+  },
+  "neptun": {
+   "koc": "Cesareti ve bireysel kahramanlığı idealleştirme, seninle aynı dönemde doğanların paylaştığı bir hayaldir.",
+   "boga": "Kuşağın doğayla uyum ve güvenli bir bolluk üzerine ortak idealler besleyebilir.",
+   "ikizler": "Sözün, bilginin ve bağlantının dünyayı iyileştireceği umudu yaşıtlarınla ortak olabilir.",
+   "yengec": "Yuva, vatan ve aidiyeti romantik bir gözle görme eğilimi dönemine özgüdür.",
+   "aslan": "Sanatı, sahneyi ve büyük aşk hikayelerini yüceltme, o neslin ortak duyarlılıklarındandır.",
+   "basak": "Hizmet, sadelik ve işe yarar bir iyilik fikri akranlarında da karşılık bulur.",
+   "terazi": "Barış, uyum ve ideal ilişki hayalini kendi kuşağındaki pek çok kişiyle paylaşırsın.",
+   "akrep": "Derin gerçeklere ve dönüşüme duyulan merak, doğduğun yılların insanlarında yaygındır.",
+   "yay": "Sınırları aşan bir anlam arayışı ve farklı inançlara açıklık neslinin belirgin yanı olabilir.",
+   "oglak": "Kurumların ve başarı hayalinin sorgulanıp yeniden kurulması, yaşıtlarının ortak temasıdır.",
+   "kova": "İnsanlık, eşitlik ve dijital bir ortaklık ideali aynı yaşlardakilerle seni buluşturabilir.",
+   "balik": "Empati, sanat ve ruhsallıkta sınırların erimesini arzulama, senin kuşağında güçlü hissedilebilir."
+  },
+  "pluton": {
+   "koc": "Plüton burcu kuşağa aittir: senin neslin kendini var etme ve öncülük konusunda köklü dönüşümler yaşayabilir.",
+   "boga": "Değer, kaynak ve güvenlik anlayışının temelden sarsılıp yenilenmesi yaşıtlarınla ortak bir temadır.",
+   "ikizler": "Bilginin ve iletişimin gücünü yeniden keşfetmek, o dönemde doğanların paylaştığı bir süreçtir.",
+   "yengec": "Aile, yurt ve güven duygusunda derin değişimler, bu kuşağın ortak hikayesinde yer tutar.",
+   "aslan": "Bireysel güç, liderlik ve kendini gösterme konuları akranlarında yoğun biçimde işlenir.",
+   "basak": "Çalışma, düzen ve hizmet alışkanlıklarını kökten yenileme eğilimi neslinin özelliklerindendir.",
+   "terazi": "İlişki ve adalet kurallarını baştan tartmak, seninle aynı yıllarda dünyaya gelenlerin ortak işidir.",
+   "akrep": "Saklı olanı açığa çıkarma ve krizden yenilenerek çıkma gücü, kuşağınla paylaştığın bir yoğunluktur.",
+   "yay": "İnançları, eğitimi ve küresel bakışı dönüştürme isteği senin yaş grubunda belirgin olabilir.",
+   "oglak": "Otoriteyi, sistemleri ve kariyer düzenini sorgulayıp yeniden inşa etmek neslinin gündemidir.",
+   "kova": "Teknoloji ve topluluk gücüyle toplumu dönüştürme teması yaşıtlarının ortak paydasıdır.",
+   "balik": "Hayal, inanç ve ortak şefkat alanında derin bir yenilenme, o kuşağın tamamına ait bir eğilimdir."
+  }
+ }
+}
